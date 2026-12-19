@@ -38,7 +38,9 @@ dev = [
 uspas-llrf-core = "uspas_llrf_core.__main__:main"
 
 [project.urls]
-Homepage = "https://gitlab.lbl.gov/uspas-llrf/uspas_llrf_core"
+Homepage = "https://github.com/BerkeleyLab/uspas_llrf_core"
+Repository = "https://github.com/BerkeleyLab/uspas_llrf_core"
+Issues = "https://github.com/BerkeleyLab/uspas_llrf_core/issues"
 
 [tool.setuptools.packages.find]
 where = ["."]
