@@ -1,0 +1,91 @@
+# The core's CI. Every job runs on every push to a branch (the repository is
+# small); branch pipelines only: a push to a branch with an open MR would
+# otherwise also create a merge-request pipeline (duplicate jobs). Web,
+# scheduled and tag pipelines still run.
+workflow:
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "merge_request_event"
+      when: never
+    - when: always
+
+stages:
+  - test
+  - release
+
+variables:
+  GIT_SUBMODULE_STRATEGY: normal  # bedrock
+
+image: mohs.dhcp.lbl.gov/xilinx_env_trixie_custom_verilator
+
+default:
+  before_script:
+    - python3 -m venv .venv
+    - source .venv/bin/activate
+    - pip install -e '.[test,dev]'
+
+flake8_check:
+  stage: test
+  script:
+    - flake8 uspas_llrf_core rtl/tests examples setup.py
+
+# the core's Python tests (maps, generator, config, manifest), and the core
+# lint: llrf_core with the core-only map, from the manifest; the front-ends
+core_test:
+  stage: test
+  script:
+    - pytest uspas_llrf_core
+    - make -C rtl/tests/llrf_core_lint
+
+# the unit tests (cocotb, Verilator), and the examples
+rtl_test:
+  stage: test
+  script:
+    - make -C rtl/tests
+
+examples_test:
+  stage: test
+  script:
+    - make -C examples
+
+# the core as a guest gets it: the wheel installed in a new venv, IPs
+# generated outside the checkout with the shipped bedrock and with --bedrock
+# (a copy of the submodule), each linted from its own file list; the bedrock
+# files the core uses the same in the submodule as in the wheel; the core's
+# testbench on a generated IP (AXI4-Lite, baseband), from the wheel
+core_wheel:
+  stage: test
+  script:
+    - pip install build
+    - python -m build --wheel -o /tmp/core_wheel .
+    - python3 -m venv /tmp/core_venv
+    - /tmp/core_venv/bin/pip install "$(echo /tmp/core_wheel/*.whl)[test]"
+    - /tmp/core_venv/bin/uspas-llrf-core config --bedrock-check submodules/bedrock
+    - cp -r submodules/bedrock /tmp/guest_bedrock
+    - cd /tmp
+    - /tmp/core_venv/bin/uspas-llrf-core gen --io axis -o ip_shipped
+    - /tmp/core_venv/bin/uspas-llrf-core gen --bus lb --bedrock /tmp/guest_bedrock -o ip_guest
+    - for d in ip_shipped ip_guest; do
+        verilator --lint-only -Wno-TIMESCALEMOD -Wno-PINCONNECTEMPTY --top-module llrf_core_ip
+        $d/rtl/core/lint_waivers.vlt -F $d/llrf_core_ip.f || exit 1; done
+    - /tmp/core_venv/bin/uspas-llrf-core test -o core_tb
+
+# a release: a tag core-v<version> (protected), after the tests have passed,
+# publishes the wheel to this project's package registry and to PyPI. The tag
+# must match the version in pyproject.toml. PYPI_TOKEN is a masked, protected
+# CI/CD variable (a PyPI API token for the project uspas-llrf-core).
+core_release:
+  stage: release
+  needs: [flake8_check, core_test, rtl_test, examples_test, core_wheel]
+  rules:
+    - if: $CI_COMMIT_TAG =~ /^core-v/
+  script:
+    - pip install build twine
+    - python -m build --wheel -o dist .
+    - version=${CI_COMMIT_TAG#core-v}
+    - ls dist/uspas_llrf_core-${version}-py3-none-any.whl ||
+        { echo "tag $CI_COMMIT_TAG does not match the wheel's version:"; ls dist; exit 1; }
+    - TWINE_USERNAME=gitlab-ci-token TWINE_PASSWORD=${CI_JOB_TOKEN}
+        twine upload --repository-url ${CI_API_V4_URL}/projects/${CI_PROJECT_ID}/packages/pypi
+        dist/uspas_llrf_core-${version}-py3-none-any.whl
+    - TWINE_USERNAME=__token__ TWINE_PASSWORD=${PYPI_TOKEN}
+        twine upload dist/uspas_llrf_core-${version}-py3-none-any.whl

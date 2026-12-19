@@ -2,10 +2,8 @@
 requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
-# uspas_llrf_core: the portable LLRF core (plan §2.10, step 19d): the
-# register-map generator, the model and the RTL, for a guest that installs it
-# with pip. The app (Dash, LEEP, hardware tools) is app/pyproject.toml; a
-# development checkout installs both: pip install -e . -e app
+# uspas_llrf_core: the portable LLRF core: the register-map generator, the
+# model and the RTL, for a guest that installs it with pip
 [project]
 name = "uspas_llrf_core"
 version = "0.1.0"
@@ -40,7 +38,7 @@ dev = [
 uspas-llrf-core = "uspas_llrf_core.__main__:main"
 
 [project.urls]
-Homepage = "https://gitlab.lbl.gov/uspas-llrf/uspas_llrf"
+Homepage = "https://gitlab.lbl.gov/uspas-llrf/uspas_llrf_core"
 
 [tool.setuptools.packages.find]
 where = ["."]
@@ -52,7 +50,7 @@ exclude = ["uspas_llrf_core.tests*"]  # source-tree tests: they read rtl/ and su
 uspas_llrf_core = ["settings.json"]
 
 [tool.pytest.ini_options]
-testpaths = ["uspas_llrf_core", "app/uspas_llrf"]
+testpaths = ["uspas_llrf_core"]
 norecursedirs = ["submodules", ".venv", "_autogen", "_dep"]
 
 [tool.flake8]
