@@ -13,6 +13,6 @@ TOP = Path(__file__).resolve().parents[2]
 
 
 def test_files_exist():
-    rtl, bedrock = TOP / 'rtl', TOP / 'submodules' / 'bedrock'
+    rtl, bedrock = TOP / 'rtl', TOP / 'bedrock'
     files = [rtl / f for f in sources.SHIPPED_RTL] + [bedrock / f for f in sources.SHIPPED_BEDROCK]
     assert not [str(f) for f in files if not f.is_file()]

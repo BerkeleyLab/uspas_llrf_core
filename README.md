@@ -18,7 +18,7 @@ The Marble+Zest designs, the application and the platform are in [uspas_llrf](ht
 | [uspas_llrf_core/](uspas_llrf_core) | Python: the register map (`regmap.py`), the DSP, core and shell models, the IP generator (`gen.py`), the core's testbench (`tb/`), the file manifest (`sources.py`) of what the wheel ships |
 | [rtl/](rtl) | RTL: the core (`core/`), DSP primitives (`dsp/`), the IF front end (`frontend/`), localbus (`localbus/`), and the unit tests (`tests/`, one directory per unit, cocotb) |
 | [examples/](examples) | Teaching examples: one IF channel through the loop (`llrf_loop/`), a BPM (`bpm/`) |
-| `submodules/bedrock` | [Bedrock](https://github.com/BerkeleyLab/Bedrock), the DSP and bus library the RTL uses; the wheel ships the files the manifest lists |
+| `bedrock` | [Bedrock](https://github.com/BerkeleyLab/Bedrock), the DSP and bus library the RTL uses; the wheel ships the files the manifest lists |
 
 ## Development
 

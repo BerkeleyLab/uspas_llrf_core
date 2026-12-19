@@ -59,8 +59,8 @@ core_wheel:
     - python -m build --wheel -o /tmp/core_wheel .
     - python3 -m venv /tmp/core_venv
     - /tmp/core_venv/bin/pip install "$(echo /tmp/core_wheel/*.whl)[test]"
-    - /tmp/core_venv/bin/uspas-llrf-core config --bedrock-check submodules/bedrock
-    - cp -r submodules/bedrock /tmp/guest_bedrock
+    - /tmp/core_venv/bin/uspas-llrf-core config --bedrock-check bedrock
+    - cp -r bedrock /tmp/guest_bedrock
     - cd /tmp
     - /tmp/core_venv/bin/uspas-llrf-core gen --io axis -o ip_shipped
     - /tmp/core_venv/bin/uspas-llrf-core gen --bus lb --bedrock /tmp/guest_bedrock -o ip_guest

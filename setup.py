@@ -3,7 +3,7 @@ files, as uspas_llrf_core/sources.py names them, into the package
 (uspas_llrf_core/rtl/, uspas_llrf_core/bedrock/), so `uspas-llrf-core gen`
 works from a wheel without this repository, and the Marble designs compile
 the core and the IF front ends from it (step 21b). An editable install (pip
-install -e .) reads rtl/ and submodules/bedrock in place. Build the wheel
+install -e .) reads rtl/ and bedrock in place. Build the wheel
 only (python -m build --wheel): an sdist would not carry the files."""
 import runpy
 import shutil
@@ -23,7 +23,7 @@ class BuildPy(build_py):
         s = runpy.run_path(str(HERE / 'uspas_llrf_core' / 'sources.py'))
         pkg = Path(self.build_lib) / 'uspas_llrf_core'
         for root, sub, files in ((HERE / 'rtl', 'rtl', s['SHIPPED_RTL']),
-                                 (HERE / 'submodules' / 'bedrock', 'bedrock', s['SHIPPED_BEDROCK'])):
+                                 (HERE / 'bedrock', 'bedrock', s['SHIPPED_BEDROCK'])):
             for f in files:
                 dst = pkg / sub / f
                 dst.parent.mkdir(parents=True, exist_ok=True)

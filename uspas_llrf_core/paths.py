@@ -3,7 +3,7 @@ directory and the bedrock files it ships, for `uspas-llrf-core gen` and for
 a build that compiles the core from its installation (`uspas-llrf-core
 config`, which this repository's dir_list.mk asks). A wheel carries them in
 the package; an editable install reads this repository's rtl/ and
-submodules/bedrock in place. Imports nothing heavy: make runs it once per
+bedrock in place. Imports nothing heavy: make runs it once per
 build."""
 from pathlib import Path
 
@@ -23,7 +23,7 @@ def rtl_root():
 def shipped_bedrock():
     """The bedrock files shipped with the core: packaged (wheel) or this
     repository's submodule; None if neither is there."""
-    for d in (PKG_DIR / 'bedrock', PKG_DIR.parent / 'submodules' / 'bedrock'):
+    for d in (PKG_DIR / 'bedrock', PKG_DIR.parent / 'bedrock'):
         if (d / sources.BEDROCK_V[0]).exists():
             return d
     return None
