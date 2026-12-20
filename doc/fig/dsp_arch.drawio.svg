@@ -1,0 +1,924 @@
+<svg host="65bd71144e" xmlns="http://www.w3.org/2000/svg" style="background: #ffffff; background-color: light-dark(#ffffff, #121212); color-scheme: light;" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="537px" height="393px" viewBox="0 0 537 393" id="ge-svg-ITxWq-Av7D9l_vVN3eTc" content="&lt;mxfile&gt;&lt;diagram id=&quot;VSAqiusvJL3HVrS3zqtv&quot; name=&quot;llrf&quot;&gt;7Vxbc5s4FP41ntl9cAbEzX5MnGybbrpNm2zSPmUUkDENIFbGt/z6FSBsJDA25mInbaftwEES8vnOnQM9ZeQtPxAYTD5jC7k9IFnLnnLZA2A4APT/iLBKCLImDxOKTRyL0TaEO+cVMaLEqDPHQlNuYIixGzoBTzSx7yMz5GiQELzgh42xy+7K1g+gjXKEOxO6iJsXUR8dK5wwqiFlhn9Ejj1Jby2nV56h+WITPPPZDXtAGcd/ksseXC+WEKYTaOFFZi/KVU8ZEYzD5MhbjpAbMdfhfsFfW66uN06QH+4zoX9uTT77Tz+vhzP/p6bevNxY8z7PXfjsiszarJ7+jHCVDop+fdBTLsaO646wiwklW2gMZy6dcpEMn0N3hlIGxQREQrTMLMl2+wFhD4VkRYdMMvxWBmwriw06Wro9tkw6hMngWrYgkw17vfSGPfSAcaiYWx8nwdWD5zzgcX9K+g++rfx73pelQZ4vZXzNMCuWFBStLlHmLCZOiO4CaEZXF1S1KG0SenQ3lzI9XMtKfBIS/LKWTlDE2ms/RCTALgwd7PeAHgNgOXN6aMdYaKM/6L/Q8aiuUe5pozGBZs+4GD9FZLQM6bEVUS7jvzx9GjC6NvozXZzyL7v+IdDqeWQHPLAK4JGV9faQHZ4mspfIdLx6sK7h4+nQMo8Eq9wGrP+oz4/30sUKGJZ8O/mGXvWbQV82koWRZYv2fk+Y8YyYqOwOOXGI7nXHTn3sIx5/tHTC75njH5HYnGns7HLJpCg+WbGTYp4TFKn7nP9dRRxkU2+xQ3/xGgRNBGEogBBCYqOQzRJwWG+jBjTd6JsLn5F7sXbVqZtiwBR7Lug6tk8pJorMKiVEGuDQmOGcXQhxdJcpvanj2zdoHDLt5fVZEdW9wCMmWudsFC4hPKeE++8ZzXwWh1GaU0tXgbpTWVXZOBtwkmK0pa3gYJGITRqH+04MPceyoumFAsSLWAJrXk7y5puDe++wKGfXPztLuuctJlkQmeuvcchM//uGoNuYZBRYcV0QDCAKRnt2XGnQjJdHdjUNOSi35HSzZBXN6ktnkpwSkqmqMkwJm8nxGTf7FhHq7mOZzghnPoZIzPcuA1zDrdQCVOvtnXeUCYSA1k1k7A+1AwRNnVe2k4ixQeT54t+t0UDrcqcvySs2jc6uk+BqTwUs5D2bQiUG6DKnb6Cqz1e56X1Z4RfA4/EUteLs1beiv8bh+qvp6pvS33jqOSFwlRnAhH67BAlRI5C0rLzkx8ul4+lBsoNGpU2vaVzUN2JcvjZpXBRD1avakzRiWxf/urInKZSHG5S9zUSq8ZKg7Tt0fU8lHjahxBtctuVyif1sLZfrqHbyxnO5b0fP5QTj3VoiJ9dWz11ll+GB3l46Gw6HnMdXFX0/ly8YALDLAuQde7Su6P7zdqKsPnmscF0GNV1qKhEn71MbDdgVoPMhd+WIXeGmdxixy/KpqrB8JkkGXz1NIu/KKmzsUuEihd0nXj9JFVbqqnBx6HR6KtxoWExRMw5U4TQYMzrTWf3gOOwXLqAmZdOkhBoVUzsroCpdPdw0tN/x+R7xuYtx8GSGxD16mN5CnP7p/uuXW1PXroPhzHk0P5wH2sd+kz6+/LH6Fi+PSTjBNvahe7WhCsZjM+YGR7IQw/sTheGKdRPBGdXdBmvzQpSgKsYhdb09o4JENzsICgoFAPxSArBvcVcs9ejg3QpA6w/WUt9zCviryqCdVL9WYj84Jv6tP5g5Jfw1XekuT3wb+B8eGb7ljOHcC9bRH0mjudtrOiiKAfOXUsoYx4ndhgv6fzOcXuhPY2k8pwMGwTKZxS6n63jYmqU9mqP8bcYIWf0xJgtIrEy8mdy1RshZ0EJriBGnxuciktaSwP2aKertBE7Rb5ErEzkgNZDl4O8P/fmXufYJTi7+fno0vdelVaPTkEIdRId0KnRd5GKbQI+yJMjYeu5axgnsSpbHzhKl70MU9wKX57ObUkWmuLGAc0TR9KYN9vMW5KvrdyDSVcSn/E1krIVYgt9Ytoyl0hmWTcaehTcobhLrKPTcNHX/yMaaOwLPTV/Bj3S9Sk0Gx00xC1HQ2ob5OBWGxiDb7rOOhZj+G7HqiIFjItbkay7vEbGjNkAXMnTwPhHrwMW10kdXC0vl4KC01VcH7x3P8e2D4kSl8jMqRWstfWuymewdxIn13NQwJyYhcWw7elq+twKl3UigBHKhF2J780Ou5Wn9mHybZG1pZs0tJK4jvhbe3AuOZZyukaou4CpuiInU/QWF5oRBHRWdUumcYjfaxUVSCbqMehnjOYhczVHSSyP3ihprspUr9oRe7MYhOIRhtjsnkyonNbdsjjz1YXCPE3ZufQZ/gC0CeVskvP8PNAHpMsGsZ4tA27ZoS5fVUYzRYR69uqE6waQ1bdrap1uuVFJOu1uOVZamAfQLi8z5enLUYFfwdQH+EwLJehXrVLsa8YY64N1P5VfeBf+l8vMb6csrloUmn7KfoNWo8i2D5qzG6eV0coUXz0oF5d0bjeRLMy0bDenMkA2hgR5UtRlrUDswE60XxI8cXJyOmThquUCu8PJ7qaCctpkQdJ59bqip1nyq3OqA//xEdeUGwowWdbujz91UrRGNXGy+dFAlqqBE9HTzUbyE/5tPDypX/wM=&lt;/diagram&gt;&lt;/mxfile&gt;">
+    <style type="text/css">
+        @supports (color: light-dark(#000, #fff)) { #ge-svg-ITxWq-Av7D9l_vVN3eTc { --ge-adaptive-bg: light-dark(#ffffff, var(--ge-dark-color, #121212)); --ge-adaptive-fg: light-dark(#000000, var(--ge-light-color, #ffffff)); } }
+    </style>
+    <defs>
+        <style xmlns="http://www.w3.org/1999/xhtml" id="MJX-SVG-styles">
+            &#xa;mjx-container[overflow="scroll"][display] {&#xa;  overflow: auto clip;&#xa;  min-width: initial !important;&#xa;}&#xa;&#xa;mjx-container[overflow="truncate"][display] {&#xa;  overflow: hidden clip;&#xa;  min-width: initial !important;&#xa;}&#xa;&#xa;mjx-container[display] {&#xa;  display: block;&#xa;  text-align: center;&#xa;  justify-content: center;&#xa;  margin: .7em 0;&#xa;  padding: .3em 2px;&#xa;}&#xa;&#xa;mjx-container[display][width="full"] {&#xa;  display: flex;&#xa;}&#xa;&#xa;mjx-container[justify="left"] {&#xa;  text-align: left;&#xa;  justify-content: left;&#xa;}&#xa;&#xa;mjx-container[justify="right"] {&#xa;  text-align: right;&#xa;  justify-content: right;&#xa;}&#xa;&#xa;mjx-container[jax="SVG"] {&#xa;  direction: ltr;&#xa;  white-space: nowrap;&#xa;}&#xa;&#xa;mjx-container[jax="SVG"] &gt; svg {&#xa;  overflow: visible;&#xa;  min-height: 1px;&#xa;  min-width: 1px;&#xa;}&#xa;&#xa;mjx-container[jax="SVG"] &gt; svg a {&#xa;  fill: blue;&#xa;  stroke: blue;&#xa;}&#xa;&#xa;rect[data-sre-highlighter-added]:has(+ .mjx-selected), rect[data-sre-highlighter-bbox].mjx-selected {&#xa;  stroke: black;&#xa;  stroke-width: 80px;&#xa;}&#xa;&#xa;@media (prefers-color-scheme: dark) {&#xa;  rect[data-sre-highlighter-added]:has(+ .mjx-selected), rect[data-sre-highlighter-bbox].mjx-selected {&#xa;    stroke: #C8C8C8;&#xa;  }&#xa;}&#xa;&#xa;mjx-container[jax="SVG"] mjx-break {&#xa;  white-space: normal;&#xa;  line-height: 0;&#xa;  clip-path: rect(0 0 0 0);&#xa;  font-family: MJX-ZERO ! important;&#xa;}&#xa;&#xa;mjx-break[size="0"] {&#xa;  letter-spacing: -0.999em;&#xa;}&#xa;&#xa;mjx-break[size="1"] {&#xa;  letter-spacing: -0.889em;&#xa;}&#xa;&#xa;mjx-break[size="2"] {&#xa;  letter-spacing: -0.833em;&#xa;}&#xa;&#xa;mjx-break[size="3"] {&#xa;  letter-spacing: -0.778em;&#xa;}&#xa;&#xa;mjx-break[size="4"] {&#xa;  letter-spacing: -0.722em;&#xa;}&#xa;&#xa;mjx-break[size="5"] {&#xa;  letter-spacing: -0.667em;&#xa;}&#xa;&#xa;mjx-container[jax="SVG"] mjx-break[newline]::before {&#xa;  white-space: pre;&#xa;  content: "\A";&#xa;}&#xa;&#xa;mjx-break[newline] + svg[width="0.054ex"] {&#xa;  margin-right: -1px;&#xa;}&#xa;&#xa;mjx-break[prebreak] {&#xa;  letter-spacing: -.999em;&#xa;}&#xa;&#xa;@font-face /* zero */ {&#xa;  font-family: MJX-ZERO;&#xa;  src: url(data:application/x-font-woff;charset=utf-8;base64,T1RUTwAJAIAAAwAQQ0ZGIGnFMZkAAARQAAAAlE9TLzJpUWOBAAABAAAAAGBjbWFwAAwAUwAABAQAAAAsaGVhZCFRvpAAAACcAAAANmhoZWEC8AD9AAAA1AAAACRobXR4A+gAAAAABOQAAAAIbWF4cAACUAAAAAD4AAAABm5hbWVNb8+2AAABYAAAAqNwb3N0AAMAAAAABDAAAAAgAAEAAAABAABVWOu4Xw889QADA+gAAAAA3ym+2AAAAADfKb7YAAAAAAPoAAAAAAADAAIAAAAAAAAAAQAAAu79EgAAA+gAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAIAAFAAAAIAAAADA+gB9AAFAAACigK7AAAAjAKKArsAAAHfADEBAgAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAABYWFhYAEAAIAAgAu79EgAAAu4C7gAAAAEAAAAAAXcAAAAgACAAAAAAACIBngABAAAAAAAAAAEAQQABAAAAAAABAAsAAAABAAAAAAACAAcAIQABAAAAAAADABUAxgABAAAAAAAEABMANgABAAAAAAAFAAsApQABAAAAAAAGABIAbwABAAAAAAAHAAEAQQABAAAAAAAIAAEAQQABAAAAAAAJAAEAQQABAAAAAAAKAAEAQQABAAAAAAALAAEAQQABAAAAAAAMAAEAQQABAAAAAAANAAEAQQABAAAAAAAOAAEAQQABAAAAAAAQAAsAAAABAAAAAAARAAcAIQADAAEECQAAAAIAXwADAAEECQABABYACwADAAEECQACAA4AKAADAAEECQADACoA2wADAAEECQAEACYASQADAAEECQAFABYAsAADAAEECQAGACQAgQADAAEECQAHAAIAXwADAAEECQAIAAIAXwADAAEECQAJAAIAXwADAAEECQAKAAIAXwADAAEECQALAAIAXwADAAEECQAMAAIAXwADAAEECQANAAIAXwADAAEECQAOAAIAXwADAAEECQAQABYACwADAAEECQARAA4AKG1qeC1sbS16ZXJvAG0AagB4AC0AbABtAC0AegBlAHIAb1JlZ3VsYXIAUgBlAGcAdQBsAGEAcm1qeC1sbS16ZXJvIFJlZ3VsYXIAbQBqAHgALQBsAG0ALQB6AGUAcgBvACAAUgBlAGcAdQBsAGEAcm1qeC1sbS16ZXJvUmVndWxhcgBtAGoAeAAtAGwAbQAtAHoAZQByAG8AUgBlAGcAdQBsAGEAclZlcnNpb24gMC4xAFYAZQByAHMAaQBvAG4AIAAwAC4AMSA6bWp4LWxtLXplcm8gUmVndWxhcgAgADoAbQBqAHgALQBsAG0ALQB6AGUAcgBvACAAUgBlAGcAdQBsAGEAcgAAAAABAAMAAQAAAAwABAAgAAAABAAEAAEAAAAg//8AAAAg////4QABAAAAAAADAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAEAQABAQETbWp4LWxtLXplcm9SZWd1bGFyAAEBASf4GwD4HAL4HQP4HgSLi/mC+nwFHQAAAIYPHQAAAIkRix0AAACUEgAFAQEMHyoxNlZlcnNpb24gMC4xbWp4LWxtLXplcm8gUmVndWxhcm1qeC1sbS16ZXJvUmVndWxhcnNwYWNlAAAAAYsAAgEBAwaLDvp8DgAAAAAD6AAA) format("woff");&#xa;}&#xa;&#xa;g[data-mml-node="merror"] &gt; g {&#xa;  fill: red;&#xa;  stroke: red;&#xa;}&#xa;&#xa;g[data-mml-node="merror"] &gt; rect[data-background] {&#xa;  fill: yellow;&#xa;  stroke: none;&#xa;}&#xa;&#xa;g[data-mml-node="mtable"] &gt; line[data-line], svg[data-table] &gt; g &gt; line[data-line] {&#xa;  stroke-width: 70px;&#xa;  fill: none;&#xa;}&#xa;&#xa;g[data-mml-node="mtable"] &gt; rect[data-frame], svg[data-table] &gt; g &gt; rect[data-frame] {&#xa;  stroke-width: 70px;&#xa;  fill: none;&#xa;}&#xa;&#xa;g[data-mml-node="mtable"] &gt; .mjx-dashed, svg[data-table] &gt; g &gt; .mjx-dashed {&#xa;  stroke-dasharray: 140;&#xa;}&#xa;&#xa;g[data-mml-node="mtable"] &gt; .mjx-dotted, svg[data-table] &gt; g &gt; .mjx-dotted {&#xa;  stroke-linecap: round;&#xa;  stroke-dasharray: 0,140;&#xa;}&#xa;&#xa;g[data-mml-node="mtable"] &gt; g &gt; svg {&#xa;  overflow: visible;&#xa;}&#xa;&#xa;[jax="SVG"] mjx-tool {&#xa;  display: inline-block;&#xa;  position: relative;&#xa;  width: 0;&#xa;  height: 0;&#xa;}&#xa;&#xa;[jax="SVG"] mjx-tool &gt; mjx-tip {&#xa;  position: absolute;&#xa;  top: 0;&#xa;  left: 0;&#xa;}&#xa;&#xa;mjx-tool &gt; mjx-tip {&#xa;  display: inline-block;&#xa;  line-height: 0;&#xa;  padding: .2em;&#xa;  border: 1px solid #888;&#xa;  background-color: #F8F8F8;&#xa;  color: black;&#xa;  box-shadow: 2px 2px 5px #AAAAAA;&#xa;}&#xa;&#xa;g[data-mml-node="maction"][data-toggle] {&#xa;  cursor: pointer;&#xa;}&#xa;&#xa;mjx-status {&#xa;  display: block;&#xa;  position: fixed;&#xa;  left: 1em;&#xa;  bottom: 1em;&#xa;  min-width: 25%;&#xa;  padding: .2em .4em;&#xa;  border: 1px solid #888;&#xa;  font-size: 90%;&#xa;  background-color: #F8F8F8;&#xa;  color: black;&#xa;}&#xa;&#xa;g[data-mjx-collapsed] {&#xa;  fill: #55F;&#xa;}&#xa;&#xa;@media (prefers-color-scheme: dark) /* svg maction */ {&#xa;  mjx-tool &gt; mjx-tip {&#xa;    background-color: #303030;&#xa;      color: #E0E0E0;&#xa;      box-shadow: 2px 2px 5px #000;&#xa;  }&#xa;  mjx-status {&#xa;    background-color: #303030;&#xa;      color: #E0E0E0;&#xa;  }&#xa;  g[data-mjx-collapsed] {&#xa;    fill: #88F;&#xa;  }&#xa;}&#xa;&#xa;foreignObject[data-mjx-xml] {&#xa;  font-family: initial;&#xa;  line-height: normal;&#xa;  overflow: visible;&#xa;}&#xa;&#xa;foreignObject[data-mjx-html] {&#xa;  overflow: visible;&#xa;}&#xa;&#xa;mjx-measure-xml {&#xa;  position: absolute;&#xa;  left: 0;&#xa;  top: 0;&#xa;  display: inline-block;&#xa;  line-height: normal;&#xa;  white-space: normal;&#xa;}&#xa;&#xa;mjx-html {&#xa;  display: inline-block;&#xa;  line-height: normal;&#xa;  text-align: initial;&#xa;  white-space: initial;&#xa;}&#xa;&#xa;mjx-html-holder {&#xa;  display: block;&#xa;  position: absolute;&#xa;  top: 0;&#xa;  left: 0;&#xa;  bottom: 0;&#xa;  right: 0;&#xa;}&#xa;&#xa;mjx-container[jax="SVG"] path[data-c], mjx-container[jax="SVG"] use[data-c] {&#xa;  stroke-width: 3;&#xa;}&#xa;
+        </style>
+    </defs>
+    <rect fill="#ffffff" width="100%" height="100%" x="0" y="0" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+    <g>
+        <g data-cell-id="0">
+            <g data-cell-id="1">
+                <g data-cell-id="-AdhMn_jI9unj54LkLdv-1">
+                    <g>
+                        <rect x="7" y="5" width="520" height="380" fill="#ffffff" stroke="none" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff);"/>
+                    </g>
+                    <g data-cell-id="HhpEVmiVof-sr-Vng3UA-108">
+                        <g style="filter: drop-shadow(light-dark(rgba(0, 0, 0, 0.25), rgba(237, 237, 237, 0.25)) 2px 3px 2px);">
+                            <rect x="327" y="165" width="80" height="60" fill="#ffffff" stroke="#000000" stroke-width="2" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: var(--ge-adaptive-fg, #000000);"/>
+                        </g>
+                        <g>
+                            <g>
+                                <switch>
+                                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 78px; height: 1px; padding-top: 195px; margin-left: 328px;">
+                                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                                <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                    Interpolation
+                                                    <div>
+                                                        <mjx-container class="MathJax" jax="SVG" overflow="overflow">
+                                                            <svg xmlns="http://www.w3.org/2000/svg" width="5.376ex" height="3.465ex" role="img" focusable="false" viewBox="0 -983.5 2376.2 1531.5" xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -1.24ex;">
+                                                                <defs>
+                                                                    <path id="MJX-28-TEX-N-D7" d="M630 29c0 3-1 6-2 8-1 2-32 34-106 108l-104 105 104 105c74 74 105 106 106 108 1 2 2 5 2 8 0 11-9 20-21 20-7 0-16-9-116-109l-104-104-105 105c-75 74-107 105-109 106-3 1-5 2-8 2-11 0-20-10-20-20 0-3 1-5 2-8 2-4 25-28 106-109l104-104-104-104c-81-81-104-105-106-109-1-3-2-5-2-8 0-10 9-20 20-20 3 0 5 1 8 2 2 1 34 32 109 106l105 105 104-104c100-100 109-109 116-109 12 0 21 9 21 20Z"/>
+                                                                    <path id="MJX-28-TEX-I-1D453" d="M118-162l9 5c19 9 35 28 35 54 0 28-18 42-44 42-37 0-63-31-63-71 0-45 37-73 84-73 25 0 49 11 73 32 40 38 67 98 91 205 8 34 19 90 46 231l23 122 56 0c62 0 60 0 63 6 1 3 7 26 7 32 0 8-4 8-63 8-52 0-55 0-55 2 3 3 22 130 39 197 5 20 18 38 38 38 9 0 21-3 30-6l-9-5c-19-9-35-28-35-54 0-28 18-42 44-42 36 0 63 31 63 69 0 46-40 72-85 75-37 0-59-13-83-33-31-27-48-64-63-132-4-15-21-106-21-108 0-1-19-1-48-1-53 0-52 0-55-6-1-1-3-9-5-16-4-16-3-19 2-22 3-2 6-2 50-2l47 0 0-3c-4-4-79-445-102-508-9-22-22-42-40-42-10 0-20 4-29 6Z"/>
+                                                                    <path id="MJX-28-TEX-N-64" d="M244 442c-113 0-210-95-210-227 0-14 0-27 1-35 9-59 35-108 76-144 30-26 72-47 124-47 54 0 97 20 130 48l8 7 0-55 7 0c6 1 153 11 155 11l0 46-18 0c-44 2-55 8-59 35-1 3-1 142-1 309l0 304-3 0c-2 0-37-3-78-6-41-2-75-5-76-5-2 0-2-2-2-23l0-23 18 0c44-2 55-8 59-34 1-4 1-52 1-108l0-102c-33 28-78 49-132 49m129-100l0-239-4-6c-26-44-72-71-118-71-35 0-58 12-78 33-33 32-42 80-42 152 0 77 7 122 42 158 24 23 54 36 87 36 54 0 88-28 113-63Z"/>
+                                                                    <path id="MJX-28-TEX-N-61" d="M116 305c32 0 54 25 54 54 0 16-10 36-22 44 0 5 55 8 67 8 50 0 84-28 97-71 5-13 6-25 6-50l0-22-14 0c-72-4-126-15-174-37-25-11-40-21-57-38-21-21-39-49-39-86 0-13 3-26 8-38 19-49 80-80 148-80 43 0 82 14 114 41 8 7 18 21 25 28l0-4c9-32 36-60 71-60 45 0 79 29 90 65 2 7 2 9 3 47l0 39-40 0 0-36c0-39-1-45-6-55-4-9-11-14-19-14-8 0-16 5-20 14-6 12-6 9-6 140 0 130 0 128-6 146-20 64-89 108-178 108-74 0-130-21-147-57-5-11-8-22-8-32 0-29 21-54 53-54m202-130c-1-56-1-59-3-66-11-44-51-83-106-83-47 0-83 35-83 80 0 16 4 32 11 45 25 47 85 75 175 81 2 1 5 1 5 1 1 0 1-26 1-58Z"/>
+                                                                    <path id="MJX-28-TEX-N-63" d="M350 305c30 0 54 21 54 52 0 8-1 17-3 23-17 52-79 68-151 68-55 0-97-19-133-48-45-38-74-91-82-153-1-7-1-20-1-33 0-13 0-26 1-32 13-77 55-137 119-170 31-16 59-23 95-23 60 0 109 26 141 72 10 16 25 50 25 59 0 3-4 7-6 9l-14 0c-17 0-18-1-21-12-10-35-32-65-58-78-13-7-28-10-44-10-50 0-88 28-110 61-21 32-31 73-31 129 0 76 12 122 47 157 21 23 39 32 80 32 17 0 36-2 49-4 12-2 11-1 5-8-10-10-15-24-15-38 0-28 21-53 53-53Z"/>
+                                                                    <path id="MJX-28-TEX-N-73" d="M190 414c65 0 105-36 105-98 0-8 2-8 6-12l28 0 6 6 0 132c-4 4-4 6-13 6l-8 0c-8-5-14-10-22-17l-9-7-15 8c-24 12-39 15-70 15-11 1-22 1-24 0-81-8-141-43-141-129 0-6 0-11 1-15 7-40 34-73 77-93 18-9 30-12 76-21 23-5 44-10 48-11 16-5 32-15 42-27 12-12 18-23 18-47 0-55-39-78-97-78-42 0-74 17-97 51-11 19-20 41-26 69-4 16-4 16-21 16-8 0-14 0-16-1-5-3-5 0-5-87l0-79c4-4 4-6 13-6l8 0 11 10c6 5 11 10 12 11l9 9 8 7c27-22 53-36 104-36 75 0 122 26 147 74 9 19 14 40 14 69 0 9 0 18-1 24-12 46-39 79-81 99-20 11-29 13-78 22-49 10-86 18-99 54-2 4-2 11-2 17 0 48 41 65 92 65Z"/>
+                                                                    <path id="MJX-28-TEX-N-70" d="M36-148l-16 0 0-46 8 0c13 3 89 3 112 3 23 0 99 0 112-3l8 0 0 46-16 0c-20 0-42 2-49 3-5 2-10 7-12 11-1 2-1 31-1 89l0 85 8-7c34-29 76-44 120-44 20 0 41 3 62 10 80 31 134 95 148 182 1 8 2 21 2 35 0 119-73 205-164 223-10 2-15 2-32 2-59 0-102-18-138-44l-8-7-1 26 0 26-3 0c-2 0-37-3-78-6-41-2-75-5-76-5-2 0-2-2-2-23l0-23 18 0c44-2 55-8 59-34 0-5 1-125 1-245 0-120-1-238-1-240-7-13-23-14-47-14m374 366c0-61-19-119-54-155-23-25-48-37-76-37-53 0-89 32-112 72l0 239c28 35 62 65 123 65 5 0 10-1 14-1 58-10 105-90 105-183Z"/>
+                                                                </defs>
+                                                                <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+                                                                    <g data-mml-node="math" data-latex="\times \frac{f_\text{dac}}{f_\text{dsp}}">
+                                                                        <g data-mml-node="mo" data-latex="\times">
+                                                                            <use data-c="D7" xlink:href="#MJX-28-TEX-N-D7"/>
+                                                                        </g>
+                                                                        <g data-mml-node="mfrac" data-latex="\frac{f_\text{dac}}{f_\text{dsp}}" transform="translate(778,0)">
+                                                                            <g data-mml-node="msub" transform="translate(221.5,485) scale(0.707)" data-latex="f_\text{dac}">
+                                                                                <g data-mml-node="mi" data-latex="f">
+                                                                                    <use data-c="1D453" xlink:href="#MJX-28-TEX-I-1D453"/>
+                                                                                </g>
+                                                                                <g data-mml-node="mtext" transform="translate(523,-150) scale(0.707)" data-latex="\text{dac}">
+                                                                                    <use data-c="64" xlink:href="#MJX-28-TEX-N-64"/>
+                                                                                    <use data-c="61" xlink:href="#MJX-28-TEX-N-61" transform="translate(556,0)"/>
+                                                                                    <use data-c="63" xlink:href="#MJX-28-TEX-N-63" transform="translate(1056,0)"/>
+                                                                                </g>
+                                                                            </g>
+                                                                            <g data-mml-node="msub" transform="translate(220,-345) scale(0.707)" data-latex="f_\text{dsp}">
+                                                                                <g data-mml-node="mi" data-latex="f">
+                                                                                    <use data-c="1D453" xlink:href="#MJX-28-TEX-I-1D453"/>
+                                                                                </g>
+                                                                                <g data-mml-node="mtext" transform="translate(523,-150) scale(0.707)" data-latex="\text{dsp}">
+                                                                                    <use data-c="64" xlink:href="#MJX-28-TEX-N-64"/>
+                                                                                    <use data-c="73" xlink:href="#MJX-28-TEX-N-73" transform="translate(556,0)"/>
+                                                                                    <use data-c="70" xlink:href="#MJX-28-TEX-N-70" transform="translate(950,0)"/>
+                                                                                </g>
+                                                                            </g>
+                                                                            <rect width="1358.2" height="60" x="120" y="220"/>
+                                                                        </g>
+                                                                    </g>
+                                                                </g>
+                                                            </svg>
+                                                        </mjx-container>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </foreignObject>
+                                    <text x="367" y="185" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                        <tspan x="367" y="185">
+                                            Interpolation
+                                        </tspan>
+                                        <tspan x="367" y="199">
+                                            \(\times
+                                        </tspan>
+                                        <tspan x="367" y="213">
+                                            \frac{f_\text{dac}}{f_\text{dsp}}\)
+                                        </tspan>
+                                    </text>
+                                </switch>
+                            </g>
+                        </g>
+                    </g>
+                    <g data-cell-id="HhpEVmiVof-sr-Vng3UA-109">
+                        <g style="filter: drop-shadow(light-dark(rgba(0, 0, 0, 0.25), rgba(237, 237, 237, 0.25)) 2px 3px 2px);">
+                            <rect x="127" y="165" width="80" height="60" fill="#ffffff" stroke="#000000" stroke-width="2" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: var(--ge-adaptive-fg, #000000);"/>
+                        </g>
+                        <g>
+                            <g>
+                                <switch>
+                                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 78px; height: 1px; padding-top: 195px; margin-left: 128px;">
+                                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                                <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                    Decimation
+                                                    <div>
+                                                        <mjx-container class="MathJax" jax="SVG" overflow="overflow">
+                                                            <svg xmlns="http://www.w3.org/2000/svg" width="5.376ex" height="3.465ex" role="img" focusable="false" viewBox="0 -1041.6 2376.2 1531.5" xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -1.108ex;">
+                                                                <defs>
+                                                                    <path id="MJX-29-TEX-N-D7" d="M630 29c0 3-1 6-2 8-1 2-32 34-106 108l-104 105 104 105c74 74 105 106 106 108 1 2 2 5 2 8 0 11-9 20-21 20-7 0-16-9-116-109l-104-104-105 105c-75 74-107 105-109 106-3 1-5 2-8 2-11 0-20-10-20-20 0-3 1-5 2-8 2-4 25-28 106-109l104-104-104-104c-81-81-104-105-106-109-1-3-2-5-2-8 0-10 9-20 20-20 3 0 5 1 8 2 2 1 34 32 109 106l105 105 104-104c100-100 109-109 116-109 12 0 21 9 21 20Z"/>
+                                                                    <path id="MJX-29-TEX-I-1D453" d="M118-162l9 5c19 9 35 28 35 54 0 28-18 42-44 42-37 0-63-31-63-71 0-45 37-73 84-73 25 0 49 11 73 32 40 38 67 98 91 205 8 34 19 90 46 231l23 122 56 0c62 0 60 0 63 6 1 3 7 26 7 32 0 8-4 8-63 8-52 0-55 0-55 2 3 3 22 130 39 197 5 20 18 38 38 38 9 0 21-3 30-6l-9-5c-19-9-35-28-35-54 0-28 18-42 44-42 36 0 63 31 63 69 0 46-40 72-85 75-37 0-59-13-83-33-31-27-48-64-63-132-4-15-21-106-21-108 0-1-19-1-48-1-53 0-52 0-55-6-1-1-3-9-5-16-4-16-3-19 2-22 3-2 6-2 50-2l47 0 0-3c-4-4-79-445-102-508-9-22-22-42-40-42-10 0-20 4-29 6Z"/>
+                                                                    <path id="MJX-29-TEX-N-64" d="M244 442c-113 0-210-95-210-227 0-14 0-27 1-35 9-59 35-108 76-144 30-26 72-47 124-47 54 0 97 20 130 48l8 7 0-55 7 0c6 1 153 11 155 11l0 46-18 0c-44 2-55 8-59 35-1 3-1 142-1 309l0 304-3 0c-2 0-37-3-78-6-41-2-75-5-76-5-2 0-2-2-2-23l0-23 18 0c44-2 55-8 59-34 1-4 1-52 1-108l0-102c-33 28-78 49-132 49m129-100l0-239-4-6c-26-44-72-71-118-71-35 0-58 12-78 33-33 32-42 80-42 152 0 77 7 122 42 158 24 23 54 36 87 36 54 0 88-28 113-63Z"/>
+                                                                    <path id="MJX-29-TEX-N-73" d="M190 414c65 0 105-36 105-98 0-8 2-8 6-12l28 0 6 6 0 132c-4 4-4 6-13 6l-8 0c-8-5-14-10-22-17l-9-7-15 8c-24 12-39 15-70 15-11 1-22 1-24 0-81-8-141-43-141-129 0-6 0-11 1-15 7-40 34-73 77-93 18-9 30-12 76-21 23-5 44-10 48-11 16-5 32-15 42-27 12-12 18-23 18-47 0-55-39-78-97-78-42 0-74 17-97 51-11 19-20 41-26 69-4 16-4 16-21 16-8 0-14 0-16-1-5-3-5 0-5-87l0-79c4-4 4-6 13-6l8 0 11 10c6 5 11 10 12 11l9 9 8 7c27-22 53-36 104-36 75 0 122 26 147 74 9 19 14 40 14 69 0 9 0 18-1 24-12 46-39 79-81 99-20 11-29 13-78 22-49 10-86 18-99 54-2 4-2 11-2 17 0 48 41 65 92 65Z"/>
+                                                                    <path id="MJX-29-TEX-N-70" d="M36-148l-16 0 0-46 8 0c13 3 89 3 112 3 23 0 99 0 112-3l8 0 0 46-16 0c-20 0-42 2-49 3-5 2-10 7-12 11-1 2-1 31-1 89l0 85 8-7c34-29 76-44 120-44 20 0 41 3 62 10 80 31 134 95 148 182 1 8 2 21 2 35 0 119-73 205-164 223-10 2-15 2-32 2-59 0-102-18-138-44l-8-7-1 26 0 26-3 0c-2 0-37-3-78-6-41-2-75-5-76-5-2 0-2-2-2-23l0-23 18 0c44-2 55-8 59-34 0-5 1-125 1-245 0-120-1-238-1-240-7-13-23-14-47-14m374 366c0-61-19-119-54-155-23-25-48-37-76-37-53 0-89 32-112 72l0 239c28 35 62 65 123 65 5 0 10-1 14-1 58-10 105-90 105-183Z"/>
+                                                                    <path id="MJX-29-TEX-N-61" d="M116 305c32 0 54 25 54 54 0 16-10 36-22 44 0 5 55 8 67 8 50 0 84-28 97-71 5-13 6-25 6-50l0-22-14 0c-72-4-126-15-174-37-25-11-40-21-57-38-21-21-39-49-39-86 0-13 3-26 8-38 19-49 80-80 148-80 43 0 82 14 114 41 8 7 18 21 25 28l0-4c9-32 36-60 71-60 45 0 79 29 90 65 2 7 2 9 3 47l0 39-40 0 0-36c0-39-1-45-6-55-4-9-11-14-19-14-8 0-16 5-20 14-6 12-6 9-6 140 0 130 0 128-6 146-20 64-89 108-178 108-74 0-130-21-147-57-5-11-8-22-8-32 0-29 21-54 53-54m202-130c-1-56-1-59-3-66-11-44-51-83-106-83-47 0-83 35-83 80 0 16 4 32 11 45 25 47 85 75 175 81 2 1 5 1 5 1 1 0 1-26 1-58Z"/>
+                                                                    <path id="MJX-29-TEX-N-63" d="M350 305c30 0 54 21 54 52 0 8-1 17-3 23-17 52-79 68-151 68-55 0-97-19-133-48-45-38-74-91-82-153-1-7-1-20-1-33 0-13 0-26 1-32 13-77 55-137 119-170 31-16 59-23 95-23 60 0 109 26 141 72 10 16 25 50 25 59 0 3-4 7-6 9l-14 0c-17 0-18-1-21-12-10-35-32-65-58-78-13-7-28-10-44-10-50 0-88 28-110 61-21 32-31 73-31 129 0 76 12 122 47 157 21 23 39 32 80 32 17 0 36-2 49-4 12-2 11-1 5-8-10-10-15-24-15-38 0-28 21-53 53-53Z"/>
+                                                                </defs>
+                                                                <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+                                                                    <g data-mml-node="math" data-latex="\times \frac{f_\text{dsp}}{f_\text{adc}}">
+                                                                        <g data-mml-node="mo" data-latex="\times">
+                                                                            <use data-c="D7" xlink:href="#MJX-29-TEX-N-D7"/>
+                                                                        </g>
+                                                                        <g data-mml-node="mfrac" data-latex="\frac{f_\text{dsp}}{f_\text{adc}}" transform="translate(778,0)">
+                                                                            <g data-mml-node="msub" transform="translate(220,543.1) scale(0.707)" data-latex="f_\text{dsp}">
+                                                                                <g data-mml-node="mi" data-latex="f">
+                                                                                    <use data-c="1D453" xlink:href="#MJX-29-TEX-I-1D453"/>
+                                                                                </g>
+                                                                                <g data-mml-node="mtext" transform="translate(523,-150) scale(0.707)" data-latex="\text{dsp}">
+                                                                                    <use data-c="64" xlink:href="#MJX-29-TEX-N-64"/>
+                                                                                    <use data-c="73" xlink:href="#MJX-29-TEX-N-73" transform="translate(556,0)"/>
+                                                                                    <use data-c="70" xlink:href="#MJX-29-TEX-N-70" transform="translate(950,0)"/>
+                                                                                </g>
+                                                                            </g>
+                                                                            <g data-mml-node="msub" transform="translate(221.5,-345) scale(0.707)" data-latex="f_\text{adc}">
+                                                                                <g data-mml-node="mi" data-latex="f">
+                                                                                    <use data-c="1D453" xlink:href="#MJX-29-TEX-I-1D453"/>
+                                                                                </g>
+                                                                                <g data-mml-node="mtext" transform="translate(523,-150) scale(0.707)" data-latex="\text{adc}">
+                                                                                    <use data-c="61" xlink:href="#MJX-29-TEX-N-61"/>
+                                                                                    <use data-c="64" xlink:href="#MJX-29-TEX-N-64" transform="translate(500,0)"/>
+                                                                                    <use data-c="63" xlink:href="#MJX-29-TEX-N-63" transform="translate(1056,0)"/>
+                                                                                </g>
+                                                                            </g>
+                                                                            <rect width="1358.2" height="60" x="120" y="220"/>
+                                                                        </g>
+                                                                    </g>
+                                                                </g>
+                                                            </svg>
+                                                        </mjx-container>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </foreignObject>
+                                    <text x="167" y="185" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                        <tspan x="167" y="185">
+                                            Decimation
+                                        </tspan>
+                                        <tspan x="167" y="199">
+                                            \(\times
+                                        </tspan>
+                                        <tspan x="167" y="213">
+                                            \frac{f_\text{dsp}}{f_\text{adc}}\)
+                                        </tspan>
+                                    </text>
+                                </switch>
+                            </g>
+                        </g>
+                    </g>
+                    <g data-cell-id="N4bWT0By27d1PhRez6L8-17">
+                        <g transform="translate(0.5,0.5)">
+                            <path d="M 504.8 195 L 520.63 195" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                            <path d="M 525.88 195 L 518.88 198.5 L 520.63 195 L 518.88 191.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: var(--ge-adaptive-fg, #000000); stroke: var(--ge-adaptive-fg, #000000);"/>
+                        </g>
+                    </g>
+                    <g data-cell-id="N4bWT0By27d1PhRez6L8-1">
+                        <g transform="translate(0.5,0.5)" style="filter: drop-shadow(light-dark(rgba(0, 0, 0, 0.25), rgba(237, 237, 237, 0.25)) 2px 3px 2px);">
+                            <rect x="424.8" y="75" width="80" height="240" fill="#ffffff" stroke="#000000" stroke-width="3" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: var(--ge-adaptive-fg, #000000);"/>
+                        </g>
+                        <g>
+                            <g>
+                                <switch>
+                                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe center; width: 76px; height: 1px; padding-top: 82px; margin-left: 428px;">
+                                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                                <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                    <i>
+                                                        <b>
+                                                            TX
+                                                        </b>
+                                                    </i>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </foreignObject>
+                                    <text x="466" y="94" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                        TX
+                                    </text>
+                                </switch>
+                            </g>
+                        </g>
+                    </g>
+                    <g data-cell-id="N4bWT0By27d1PhRez6L8-2">
+                        <g style="filter: drop-shadow(light-dark(rgba(0, 0, 0, 0.25), rgba(237, 237, 237, 0.25)) 2px 3px 2px);">
+                            <rect x="434.8" y="165" width="60" height="60" fill="#ffffff" stroke="#000000" stroke-width="2" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: var(--ge-adaptive-fg, #000000);"/>
+                        </g>
+                        <g>
+                            <g>
+                                <switch>
+                                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 58px; height: 1px; padding-top: 195px; margin-left: 436px;">
+                                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                                <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                    <div>
+                                                        Mixer
+                                                    </div>
+                                                    <i>
+                                                        IQ to Real
+                                                    </i>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </foreignObject>
+                                    <text x="465" y="192" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                        <tspan x="465" y="192">
+                                            MixerIQ to
+                                        </tspan>
+                                        <tspan x="465" y="206">
+                                            Real
+                                        </tspan>
+                                    </text>
+                                </switch>
+                            </g>
+                        </g>
+                    </g>
+                    <g data-cell-id="N4bWT0By27d1PhRez6L8-3">
+                        <g>
+                            <path d="M 407 180 L 415.77 180.19" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                            <path d="M 421.76 180.31 L 413.68 184.14 L 415.77 180.19 L 413.85 176.14 Z" fill="#000000" stroke="#000000" stroke-width="2" stroke-miterlimit="10" pointer-events="all" style="fill: var(--ge-adaptive-fg, #000000); stroke: var(--ge-adaptive-fg, #000000);"/>
+                        </g>
+                        <g data-cell-id="N4bWT0By27d1PhRez6L8-5">
+                            <g>
+                                <g>
+                                    <switch>
+                                        <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                            <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 166px; margin-left: 418px;">
+                                                <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                                    <div style="display: inline-block; font-size: 11px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: nowrap; ">
+                                                        <mjx-container class="MathJax" jax="SVG" overflow="overflow">
+                                                            <svg xmlns="http://www.w3.org/2000/svg" width="1.14ex" height="1.545ex" role="img" focusable="false" viewBox="0 -683 504 683" xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0px;">
+                                                                <defs>
+                                                                    <path id="MJX-30-TEX-I-1D43C" d="M43 1c42 0 87 1 136 1 50 0 100 0 137-2l16 0c6 6 6 5 10 19 5 21 3 19-3 27l-32 0c-31 1-47 2-55 4-5 1-7 4-7 9 0 0 136 556 143 565 5 6 9 8 19 10 11 1 40 3 64 3 20 0 20 0 23 2 3 3 4 5 7 19 2 7 3 11 3 14 0 5-4 8-7 11l-10 0c-9-2-41-2-73-2l-55 0c-52 0-110 1-146 2-14 0-14 0-17-2-3-3-4-5-7-19-5-17-4-19 4-25l20 0c36 0 66-3 71-6 0-1 1-3 2-5 0-2-16-66-70-282-76-306-70-285-80-291-15-7-44-7-76-7l-6 0c-21 0-19-1-25-22-2-8-3-12-3-14 0-8 4-9 17-9Z"/>
+                                                                </defs>
+                                                                <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+                                                                    <g data-mml-node="math" data-latex="I">
+                                                                        <g data-mml-node="mi" data-latex="I">
+                                                                            <use data-c="1D43C" xlink:href="#MJX-30-TEX-I-1D43C"/>
+                                                                        </g>
+                                                                    </g>
+                                                                </g>
+                                                            </svg>
+                                                        </mjx-container>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </foreignObject>
+                                        <text x="418" y="169" fill="#000000" font-family="Helvetica" font-size="11px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                            \(I\)
+                                        </text>
+                                    </switch>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                    <g data-cell-id="N4bWT0By27d1PhRez6L8-4">
+                        <g>
+                            <path d="M 407 210 L 417 210 Q 427 210 422 210 L 419.5 210 Q 417 210 416.39 209.97 L 415.77 209.94" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                            <path d="M 421.77 210.25 L 413.57 213.83 L 415.77 209.94 L 413.98 205.84 Z" fill="#000000" stroke="#000000" stroke-width="2" stroke-miterlimit="10" pointer-events="all" style="fill: var(--ge-adaptive-fg, #000000); stroke: var(--ge-adaptive-fg, #000000);"/>
+                        </g>
+                        <g data-cell-id="N4bWT0By27d1PhRez6L8-6">
+                            <g>
+                                <g>
+                                    <switch>
+                                        <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                            <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 226px; margin-left: 418px;">
+                                                <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                                    <div style="display: inline-block; font-size: 11px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: nowrap; ">
+                                                        <mjx-container class="MathJax" jax="SVG" overflow="overflow">
+                                                            <svg xmlns="http://www.w3.org/2000/svg" width="1.79ex" height="2.032ex" role="img" focusable="false" viewBox="0 -704 791 898" xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.439ex;">
+                                                                <defs>
+                                                                    <path id="MJX-31-TEX-I-1D444" d="M399-80c0-67 17-114 82-114 17 0 34 4 50 11 52 26 89 91 111 156 6 20 7 25 7 29-1 5-6 9-11 9-6 0-9-4-13-14-12-41-56-79-109-79-43 0-57 19-68 69-2 7-3 14-4 16l0 5 17 8c142 65 279 232 279 419 0 148-87 250-216 268-10 1-31 1-48 1l-17 0c-80-7-160-43-232-103-15-13-47-45-60-60-63-74-104-162-116-252-1-10-1-27-1-45 0-91 27-150 76-198 47-45 108-68 177-68 27 0 55 4 84 11l15 4 0-4c0-16-3-48-3-69m-52 235c-51 0-111-47-111-109 0-2 2-8 0-8-2 0-20 13-29 21-37 36-54 83-54 157 0 15 0 30 1 41 20 168 102 323 225 383 34 17 67 25 98 25 39 0 66-11 91-30 45-33 68-86 68-167 0-16 0-33-1-43-20-155-82-289-187-361l-13-9c-7 64-40 100-88 100m-33-137c-27 0-40 12-40 34 0 31 25 55 50 63 6 2 9 3 13 3 3 0 5-1 10-1 8 0 13-1 19-2 23-8 34-27 37-66l1-10c-25-12-61-21-90-21Z"/>
+                                                                </defs>
+                                                                <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+                                                                    <g data-mml-node="math" data-latex="Q">
+                                                                        <g data-mml-node="mi" data-latex="Q">
+                                                                            <use data-c="1D444" xlink:href="#MJX-31-TEX-I-1D444"/>
+                                                                        </g>
+                                                                    </g>
+                                                                </g>
+                                                            </svg>
+                                                        </mjx-container>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </foreignObject>
+                                        <text x="418" y="229" fill="#000000" font-family="Helvetica" font-size="11px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                            \(Q\)
+                                        </text>
+                                    </switch>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                    <g data-cell-id="N4bWT0By27d1PhRez6L8-20">
+                        <g transform="translate(0.5,0.5)">
+                            <path d="M 7 195 L 20.63 195" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                            <path d="M 25.88 195 L 18.88 198.5 L 20.63 195 L 18.88 191.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: var(--ge-adaptive-fg, #000000); stroke: var(--ge-adaptive-fg, #000000);"/>
+                        </g>
+                    </g>
+                    <g data-cell-id="N4bWT0By27d1PhRez6L8-9">
+                        <g transform="translate(0.5,0.5)" style="filter: drop-shadow(light-dark(rgba(0, 0, 0, 0.25), rgba(237, 237, 237, 0.25)) 2px 3px 2px);">
+                            <rect x="27" y="75" width="80" height="240" fill="#ffffff" stroke="#000000" stroke-width="3" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: var(--ge-adaptive-fg, #000000);"/>
+                        </g>
+                        <g>
+                            <g>
+                                <switch>
+                                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe center; width: 76px; height: 1px; padding-top: 82px; margin-left: 30px;">
+                                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                                <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                    <i>
+                                                        <b>
+                                                            RX
+                                                        </b>
+                                                    </i>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </foreignObject>
+                                    <text x="68" y="94" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                        RX
+                                    </text>
+                                </switch>
+                            </g>
+                        </g>
+                    </g>
+                    <g data-cell-id="N4bWT0By27d1PhRez6L8-10">
+                        <g>
+                            <path d="M 106.92 179.64 L 118.77 179.85" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                            <path d="M 124.76 179.96 L 116.69 183.82 L 118.77 179.85 L 116.84 175.82 Z" fill="#000000" stroke="#000000" stroke-width="2" stroke-miterlimit="10" pointer-events="all" style="fill: var(--ge-adaptive-fg, #000000); stroke: var(--ge-adaptive-fg, #000000);"/>
+                        </g>
+                        <g data-cell-id="N4bWT0By27d1PhRez6L8-12">
+                            <g>
+                                <g>
+                                    <switch>
+                                        <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                            <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 165px; margin-left: 117px;">
+                                                <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                                    <div style="display: inline-block; font-size: 11px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: nowrap; ">
+                                                        <mjx-container class="MathJax" jax="SVG" overflow="overflow">
+                                                            <svg xmlns="http://www.w3.org/2000/svg" width="1.14ex" height="1.545ex" role="img" focusable="false" viewBox="0 -683 504 683" xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0px;">
+                                                                <defs>
+                                                                    <path id="MJX-32-TEX-I-1D43C" d="M43 1c42 0 87 1 136 1 50 0 100 0 137-2l16 0c6 6 6 5 10 19 5 21 3 19-3 27l-32 0c-31 1-47 2-55 4-5 1-7 4-7 9 0 0 136 556 143 565 5 6 9 8 19 10 11 1 40 3 64 3 20 0 20 0 23 2 3 3 4 5 7 19 2 7 3 11 3 14 0 5-4 8-7 11l-10 0c-9-2-41-2-73-2l-55 0c-52 0-110 1-146 2-14 0-14 0-17-2-3-3-4-5-7-19-5-17-4-19 4-25l20 0c36 0 66-3 71-6 0-1 1-3 2-5 0-2-16-66-70-282-76-306-70-285-80-291-15-7-44-7-76-7l-6 0c-21 0-19-1-25-22-2-8-3-12-3-14 0-8 4-9 17-9Z"/>
+                                                                </defs>
+                                                                <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+                                                                    <g data-mml-node="math" data-latex="I">
+                                                                        <g data-mml-node="mi" data-latex="I">
+                                                                            <use data-c="1D43C" xlink:href="#MJX-32-TEX-I-1D43C"/>
+                                                                        </g>
+                                                                    </g>
+                                                                </g>
+                                                            </svg>
+                                                        </mjx-container>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </foreignObject>
+                                        <text x="117" y="169" fill="#000000" font-family="Helvetica" font-size="11px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                            \(I\)
+                                        </text>
+                                    </switch>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                    <g data-cell-id="N4bWT0By27d1PhRez6L8-11">
+                        <g>
+                            <path d="M 107.56 210.36 L 118.77 210.15" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                            <path d="M 124.76 210.04 L 116.84 214.19 L 118.77 210.15 L 116.69 206.19 Z" fill="#000000" stroke="#000000" stroke-width="2" stroke-miterlimit="10" pointer-events="all" style="fill: var(--ge-adaptive-fg, #000000); stroke: var(--ge-adaptive-fg, #000000);"/>
+                        </g>
+                        <g data-cell-id="N4bWT0By27d1PhRez6L8-13">
+                            <g>
+                                <g>
+                                    <switch>
+                                        <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                            <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 226px; margin-left: 117px;">
+                                                <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                                    <div style="display: inline-block; font-size: 11px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: nowrap; ">
+                                                        <mjx-container class="MathJax" jax="SVG" overflow="overflow">
+                                                            <svg xmlns="http://www.w3.org/2000/svg" width="1.79ex" height="2.032ex" role="img" focusable="false" viewBox="0 -704 791 898" xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.439ex;">
+                                                                <defs>
+                                                                    <path id="MJX-33-TEX-I-1D444" d="M399-80c0-67 17-114 82-114 17 0 34 4 50 11 52 26 89 91 111 156 6 20 7 25 7 29-1 5-6 9-11 9-6 0-9-4-13-14-12-41-56-79-109-79-43 0-57 19-68 69-2 7-3 14-4 16l0 5 17 8c142 65 279 232 279 419 0 148-87 250-216 268-10 1-31 1-48 1l-17 0c-80-7-160-43-232-103-15-13-47-45-60-60-63-74-104-162-116-252-1-10-1-27-1-45 0-91 27-150 76-198 47-45 108-68 177-68 27 0 55 4 84 11l15 4 0-4c0-16-3-48-3-69m-52 235c-51 0-111-47-111-109 0-2 2-8 0-8-2 0-20 13-29 21-37 36-54 83-54 157 0 15 0 30 1 41 20 168 102 323 225 383 34 17 67 25 98 25 39 0 66-11 91-30 45-33 68-86 68-167 0-16 0-33-1-43-20-155-82-289-187-361l-13-9c-7 64-40 100-88 100m-33-137c-27 0-40 12-40 34 0 31 25 55 50 63 6 2 9 3 13 3 3 0 5-1 10-1 8 0 13-1 19-2 23-8 34-27 37-66l1-10c-25-12-61-21-90-21Z"/>
+                                                                </defs>
+                                                                <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+                                                                    <g data-mml-node="math" data-latex="Q">
+                                                                        <g data-mml-node="mi" data-latex="Q">
+                                                                            <use data-c="1D444" xlink:href="#MJX-33-TEX-I-1D444"/>
+                                                                        </g>
+                                                                    </g>
+                                                                </g>
+                                                            </svg>
+                                                        </mjx-container>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </foreignObject>
+                                        <text x="117" y="229" fill="#000000" font-family="Helvetica" font-size="11px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                            \(Q\)
+                                        </text>
+                                    </switch>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                    <g data-cell-id="N4bWT0By27d1PhRez6L8-16">
+                        <g style="filter: drop-shadow(light-dark(rgba(0, 0, 0, 0.25), rgba(237, 237, 237, 0.25)) 2px 3px 2px);">
+                            <rect x="37" y="165" width="60" height="60" fill="#ffffff" stroke="#000000" stroke-width="2" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: var(--ge-adaptive-fg, #000000);"/>
+                        </g>
+                        <g>
+                            <g>
+                                <switch>
+                                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 58px; height: 1px; padding-top: 195px; margin-left: 38px;">
+                                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                                <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                    <div>
+                                                        Mixer
+                                                    </div>
+                                                    <i>
+                                                        Real to IQ
+                                                    </i>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </foreignObject>
+                                    <text x="67" y="192" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                        <tspan x="67" y="192">
+                                            MixerReal
+                                        </tspan>
+                                        <tspan x="67" y="206">
+                                            to IQ
+                                        </tspan>
+                                    </text>
+                                </switch>
+                            </g>
+                        </g>
+                    </g>
+                    <g data-cell-id="HhpEVmiVof-sr-Vng3UA-75">
+                        <g transform="translate(0.5,0.5)" style="filter: drop-shadow(light-dark(rgba(0, 0, 0, 0.25), rgba(237, 237, 237, 0.25)) 2px 3px 2px);">
+                            <rect x="227" y="75" width="80" height="240" fill="#ffffff" stroke="#000000" stroke-width="3" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: var(--ge-adaptive-fg, #000000);"/>
+                        </g>
+                        <g>
+                            <g>
+                                <switch>
+                                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe center; width: 76px; height: 1px; padding-top: 82px; margin-left: 230px;">
+                                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                                <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                    <i>
+                                                        <b>
+                                                            loop_ctrl
+                                                        </b>
+                                                    </i>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </foreignObject>
+                                    <text x="268" y="94" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                        loop_ctrl
+                                    </text>
+                                </switch>
+                            </g>
+                        </g>
+                    </g>
+                    <g data-cell-id="JTQOPc65Ip9uiWcGAp5H-1">
+                        <g transform="translate(0.5,0.5)">
+                            <path d="M 207 180 L 220.63 180" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                            <path d="M 225.88 180 L 218.88 183.5 L 220.63 180 L 218.88 176.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: var(--ge-adaptive-fg, #000000); stroke: var(--ge-adaptive-fg, #000000);"/>
+                        </g>
+                    </g>
+                    <g data-cell-id="JTQOPc65Ip9uiWcGAp5H-2">
+                        <g transform="translate(0.5,0.5)">
+                            <path d="M 207 210 L 220.63 210" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                            <path d="M 225.88 210 L 218.88 213.5 L 220.63 210 L 218.88 206.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: var(--ge-adaptive-fg, #000000); stroke: var(--ge-adaptive-fg, #000000);"/>
+                        </g>
+                    </g>
+                    <g data-cell-id="JTQOPc65Ip9uiWcGAp5H-3">
+                        <g transform="translate(0.5,0.5)">
+                            <path d="M 307 180.12 L 320.63 180.11" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                            <path d="M 325.88 180.1 L 318.89 183.61 L 320.63 180.11 L 318.88 176.61 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: var(--ge-adaptive-fg, #000000); stroke: var(--ge-adaptive-fg, #000000);"/>
+                        </g>
+                    </g>
+                    <g data-cell-id="JTQOPc65Ip9uiWcGAp5H-4">
+                        <g transform="translate(0.5,0.5)">
+                            <path d="M 307 210.12 L 320.63 210.11" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                            <path d="M 325.88 210.1 L 318.89 213.61 L 320.63 210.11 L 318.88 206.61 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: var(--ge-adaptive-fg, #000000); stroke: var(--ge-adaptive-fg, #000000);"/>
+                        </g>
+                    </g>
+                    <g data-cell-id="JTQOPc65Ip9uiWcGAp5H-5">
+                        <g style="filter: drop-shadow(light-dark(rgba(0, 0, 0, 0.25), rgba(237, 237, 237, 0.25)) 2px 3px 2px);">
+                            <rect x="232" y="110" width="70" height="80" fill="#ffffff" stroke="#000000" stroke-width="2" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: var(--ge-adaptive-fg, #000000);"/>
+                        </g>
+                        <g>
+                            <g>
+                                <switch>
+                                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 68px; height: 1px; padding-top: 150px; margin-left: 233px;">
+                                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                                <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                    Amp
+                                                    <br/>
+                                                    PI loop
+                                                    <br/>
+                                                    <span style="font-size: 8px;">
+                                                        modulation,
+                                                        <br/>
+                                                        feed-forward
+                                                    </span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </foreignObject>
+                                    <text x="267" y="133" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                        <tspan x="267" y="133">
+                                            Amp
+                                        </tspan>
+                                        <tspan x="267" y="147">
+                                            PI loop
+                                        </tspan>
+                                        <tspan x="267" y="161">
+                                            modulation,
+                                        </tspan>
+                                        <tspan x="267" y="175">
+                                            feed-forward
+                                        </tspan>
+                                    </text>
+                                </switch>
+                            </g>
+                        </g>
+                    </g>
+                    <g data-cell-id="JTQOPc65Ip9uiWcGAp5H-6">
+                        <g style="filter: drop-shadow(light-dark(rgba(0, 0, 0, 0.25), rgba(237, 237, 237, 0.25)) 2px 3px 2px);">
+                            <rect x="232" y="205" width="70" height="80" fill="#ffffff" stroke="#000000" stroke-width="2" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: var(--ge-adaptive-fg, #000000);"/>
+                        </g>
+                        <g>
+                            <g>
+                                <switch>
+                                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 68px; height: 1px; padding-top: 245px; margin-left: 233px;">
+                                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                                <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                    Phase
+                                                    <br/>
+                                                    PI loop
+                                                    <br/>
+                                                    <span style="font-size: 8px;">
+                                                        modulation,
+                                                        <br/>
+                                                        feed-forward
+                                                    </span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </foreignObject>
+                                    <text x="267" y="228" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                        <tspan x="267" y="228">
+                                            Phase
+                                        </tspan>
+                                        <tspan x="267" y="242">
+                                            PI loop
+                                        </tspan>
+                                        <tspan x="267" y="256">
+                                            modulation,
+                                        </tspan>
+                                        <tspan x="267" y="270">
+                                            feed-forward
+                                        </tspan>
+                                    </text>
+                                </switch>
+                            </g>
+                        </g>
+                    </g>
+                    <g data-cell-id="oXV-vOv5JahBK_Wcmzxd-1">
+                        <g style="filter: drop-shadow(light-dark(rgba(0, 0, 0, 0.25), rgba(237, 237, 237, 0.25)) 2px 3px 2px);">
+                            <path d="M 117 315 L 137 275 L 217 275 L 197 315 Z" fill="#ffffff" stroke="#000000" stroke-width="2" stroke-miterlimit="10" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: var(--ge-adaptive-fg, #000000);"/>
+                        </g>
+                        <g>
+                            <g>
+                                <switch>
+                                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 98px; height: 1px; padding-top: 295px; margin-left: 118px;">
+                                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                                <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                    IQ
+                                                    <div>
+                                                        waveforms
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </foreignObject>
+                                    <text x="167" y="292" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                        <tspan x="167" y="292">
+                                            IQ
+                                        </tspan>
+                                        <tspan x="167" y="306">
+                                            waveforms
+                                        </tspan>
+                                    </text>
+                                </switch>
+                            </g>
+                        </g>
+                    </g>
+                    <g data-cell-id="oXV-vOv5JahBK_Wcmzxd-2">
+                        <g style="filter: drop-shadow(light-dark(rgba(0, 0, 0, 0.25), rgba(237, 237, 237, 0.25)) 2px 3px 2px);">
+                            <path d="M 317 315 L 337 275 L 417 275 L 397 315 Z" fill="#ffffff" stroke="#000000" stroke-width="2" stroke-miterlimit="10" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: var(--ge-adaptive-fg, #000000);"/>
+                        </g>
+                        <g>
+                            <g>
+                                <switch>
+                                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 98px; height: 1px; padding-top: 295px; margin-left: 318px;">
+                                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                                <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                    IQ
+                                                    <div>
+                                                        waveforms
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </foreignObject>
+                                    <text x="367" y="292" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                        <tspan x="367" y="292">
+                                            IQ
+                                        </tspan>
+                                        <tspan x="367" y="306">
+                                            waveforms
+                                        </tspan>
+                                    </text>
+                                </switch>
+                            </g>
+                        </g>
+                    </g>
+                    <g data-cell-id="oXV-vOv5JahBK_Wcmzxd-4">
+                        <g transform="translate(0.5,0.5)">
+                            <path d="M 267 355 L 267 321.37" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                            <path d="M 267 316.12 L 270.5 323.12 L 267 321.37 L 263.5 323.12 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: var(--ge-adaptive-fg, #000000); stroke: var(--ge-adaptive-fg, #000000);"/>
+                        </g>
+                    </g>
+                    <g data-cell-id="oXV-vOv5JahBK_Wcmzxd-5">
+                        <g transform="translate(0.5,0.5)">
+                            <path d="M 267 335 L 167 335 L 167 321.37" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                            <path d="M 167 316.12 L 170.5 323.12 L 167 321.37 L 163.5 323.12 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: var(--ge-adaptive-fg, #000000); stroke: var(--ge-adaptive-fg, #000000);"/>
+                        </g>
+                    </g>
+                    <g data-cell-id="oXV-vOv5JahBK_Wcmzxd-6">
+                        <g transform="translate(0.5,0.5)">
+                            <path d="M 267 335 L 367 335 L 367 321.37" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                            <path d="M 367 316.12 L 370.5 323.12 L 367 321.37 L 363.5 323.12 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: var(--ge-adaptive-fg, #000000); stroke: var(--ge-adaptive-fg, #000000);"/>
+                        </g>
+                    </g>
+                    <g data-cell-id="oXV-vOv5JahBK_Wcmzxd-7">
+                        <g transform="translate(0.5,0.5)">
+                            <path d="M 267 335 L 464.8 335 L 464.8 321.37" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                            <path d="M 464.8 316.12 L 468.3 323.12 L 464.8 321.37 L 461.3 323.12 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: var(--ge-adaptive-fg, #000000); stroke: var(--ge-adaptive-fg, #000000);"/>
+                        </g>
+                    </g>
+                    <g data-cell-id="oXV-vOv5JahBK_Wcmzxd-8">
+                        <g transform="translate(0.5,0.5)">
+                            <path d="M 267 335 L 67 335 L 67 321.37" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                            <path d="M 67 316.12 L 70.5 323.12 L 67 321.37 L 63.5 323.12 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: var(--ge-adaptive-fg, #000000); stroke: var(--ge-adaptive-fg, #000000);"/>
+                        </g>
+                    </g>
+                    <g data-cell-id="oXV-vOv5JahBK_Wcmzxd-3">
+                        <g style="filter: drop-shadow(light-dark(rgba(0, 0, 0, 0.25), rgba(237, 237, 237, 0.25)) 2px 3px 2px);">
+                            <rect x="227" y="355" width="80" height="30" fill="#ffffff" stroke="#000000" stroke-width="2" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: var(--ge-adaptive-fg, #000000);"/>
+                        </g>
+                        <g>
+                            <g>
+                                <switch>
+                                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 78px; height: 1px; padding-top: 370px; margin-left: 228px;">
+                                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                                <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                    Timing
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </foreignObject>
+                                    <text x="267" y="374" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                        Timing
+                                    </text>
+                                </switch>
+                            </g>
+                        </g>
+                    </g>
+                    <g data-cell-id="oXV-vOv5JahBK_Wcmzxd-10">
+                        <g transform="translate(0.5,0.5)">
+                            <path d="M 267 355 L 267 341.37" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                            <path d="M 267 336.12 L 270.5 343.12 L 267 341.37 L 263.5 343.12 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: var(--ge-adaptive-fg, #000000); stroke: var(--ge-adaptive-fg, #000000);"/>
+                        </g>
+                        <g>
+                            <g>
+                                <switch>
+                                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 345px; margin-left: 287px;">
+                                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; background-color: #ffffff; ">
+                                                <div style="display: inline-block; font-size: 11px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; background-color: var(--ge-adaptive-bg, #ffffff); white-space: nowrap; ">
+                                                    trigger
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </foreignObject>
+                                    <text x="287" y="348" fill="#000000" font-family="Helvetica" font-size="11px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                        trigger
+                                    </text>
+                                </switch>
+                            </g>
+                        </g>
+                    </g>
+                    <g data-cell-id="oXV-vOv5JahBK_Wcmzxd-9">
+                        <g transform="translate(0.5,0.5)">
+                            <ellipse cx="267" cy="335" rx="3" ry="3" fill="#000000" stroke="none" pointer-events="all" style="fill: var(--ge-adaptive-fg, #000000);"/>
+                            <rect x="257" y="325" width="20" height="20" fill="none" stroke="none" pointer-events="all"/>
+                        </g>
+                    </g>
+                    <g data-cell-id="oXV-vOv5JahBK_Wcmzxd-12">
+                        <g transform="translate(0.5,0.5)">
+                            <path d="M 267 35 L 267 68.63" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                            <path d="M 267 73.88 L 263.5 66.88 L 267 68.63 L 270.5 66.88 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: var(--ge-adaptive-fg, #000000); stroke: var(--ge-adaptive-fg, #000000);"/>
+                        </g>
+                        <g data-cell-id="oXV-vOv5JahBK_Wcmzxd-17">
+                            <g>
+                                <g>
+                                    <switch>
+                                        <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                            <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 56px; margin-left: 288px;">
+                                                <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                                    <div style="display: inline-block; font-size: 11px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: nowrap; ">
+                                                        <span style="">
+                                                            <mjx-container class="MathJax" jax="SVG" overflow="overflow">
+                                                                <svg xmlns="http://www.w3.org/2000/svg" width="3.706ex" height="2.245ex" role="img" focusable="false" viewBox="0 -705 1637.9 992.2" xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.65ex;">
+                                                                    <defs>
+                                                                        <path id="MJX-34-TEX-I-1D453" d="M118-162l9 5c19 9 35 28 35 54 0 28-18 42-44 42-37 0-63-31-63-71 0-45 37-73 84-73 25 0 49 11 73 32 40 38 67 98 91 205 8 34 19 90 46 231l23 122 56 0c62 0 60 0 63 6 1 3 7 26 7 32 0 8-4 8-63 8-52 0-55 0-55 2 3 3 22 130 39 197 5 20 18 38 38 38 9 0 21-3 30-6l-9-5c-19-9-35-28-35-54 0-28 18-42 44-42 36 0 63 31 63 69 0 46-40 72-85 75-37 0-59-13-83-33-31-27-48-64-63-132-4-15-21-106-21-108 0-1-19-1-48-1-53 0-52 0-55-6-1-1-3-9-5-16-4-16-3-19 2-22 3-2 6-2 50-2l47 0 0-3c-4-4-79-445-102-508-9-22-22-42-40-42-10 0-20 4-29 6Z"/>
+                                                                        <path id="MJX-34-TEX-N-64" d="M244 442c-113 0-210-95-210-227 0-14 0-27 1-35 9-59 35-108 76-144 30-26 72-47 124-47 54 0 97 20 130 48l8 7 0-55 7 0c6 1 153 11 155 11l0 46-18 0c-44 2-55 8-59 35-1 3-1 142-1 309l0 304-3 0c-2 0-37-3-78-6-41-2-75-5-76-5-2 0-2-2-2-23l0-23 18 0c44-2 55-8 59-34 1-4 1-52 1-108l0-102c-33 28-78 49-132 49m129-100l0-239-4-6c-26-44-72-71-118-71-35 0-58 12-78 33-33 32-42 80-42 152 0 77 7 122 42 158 24 23 54 36 87 36 54 0 88-28 113-63Z"/>
+                                                                        <path id="MJX-34-TEX-N-73" d="M190 414c65 0 105-36 105-98 0-8 2-8 6-12l28 0 6 6 0 132c-4 4-4 6-13 6l-8 0c-8-5-14-10-22-17l-9-7-15 8c-24 12-39 15-70 15-11 1-22 1-24 0-81-8-141-43-141-129 0-6 0-11 1-15 7-40 34-73 77-93 18-9 30-12 76-21 23-5 44-10 48-11 16-5 32-15 42-27 12-12 18-23 18-47 0-55-39-78-97-78-42 0-74 17-97 51-11 19-20 41-26 69-4 16-4 16-21 16-8 0-14 0-16-1-5-3-5 0-5-87l0-79c4-4 4-6 13-6l8 0 11 10c6 5 11 10 12 11l9 9 8 7c27-22 53-36 104-36 75 0 122 26 147 74 9 19 14 40 14 69 0 9 0 18-1 24-12 46-39 79-81 99-20 11-29 13-78 22-49 10-86 18-99 54-2 4-2 11-2 17 0 48 41 65 92 65Z"/>
+                                                                        <path id="MJX-34-TEX-N-70" d="M36-148l-16 0 0-46 8 0c13 3 89 3 112 3 23 0 99 0 112-3l8 0 0 46-16 0c-20 0-42 2-49 3-5 2-10 7-12 11-1 2-1 31-1 89l0 85 8-7c34-29 76-44 120-44 20 0 41 3 62 10 80 31 134 95 148 182 1 8 2 21 2 35 0 119-73 205-164 223-10 2-15 2-32 2-59 0-102-18-138-44l-8-7-1 26 0 26-3 0c-2 0-37-3-78-6-41-2-75-5-76-5-2 0-2-2-2-23l0-23 18 0c44-2 55-8 59-34 0-5 1-125 1-245 0-120-1-238-1-240-7-13-23-14-47-14m374 366c0-61-19-119-54-155-23-25-48-37-76-37-53 0-89 32-112 72l0 239c28 35 62 65 123 65 5 0 10-1 14-1 58-10 105-90 105-183Z"/>
+                                                                    </defs>
+                                                                    <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+                                                                        <g data-mml-node="math" data-latex="f_\text{dsp}">
+                                                                            <g data-mml-node="msub" data-latex="f_\text{dsp}">
+                                                                                <g data-mml-node="mi" data-latex="f">
+                                                                                    <use data-c="1D453" xlink:href="#MJX-34-TEX-I-1D453"/>
+                                                                                </g>
+                                                                                <g data-mml-node="mtext" transform="translate(523,-150) scale(0.707)" data-latex="\text{dsp}">
+                                                                                    <use data-c="64" xlink:href="#MJX-34-TEX-N-64"/>
+                                                                                    <use data-c="73" xlink:href="#MJX-34-TEX-N-73" transform="translate(556,0)"/>
+                                                                                    <use data-c="70" xlink:href="#MJX-34-TEX-N-70" transform="translate(950,0)"/>
+                                                                                </g>
+                                                                            </g>
+                                                                        </g>
+                                                                    </g>
+                                                                </svg>
+                                                            </mjx-container>
+                                                        </span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </foreignObject>
+                                        <text x="288" y="59" fill="#000000" font-family="Helvetica" font-size="11px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                            \(f_\text{dsp}\)
+                                        </text>
+                                    </switch>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                    <g data-cell-id="oXV-vOv5JahBK_Wcmzxd-13">
+                        <g transform="translate(0.5,0.5)">
+                            <path d="M 307 20 L 464.8 20 L 464.8 68.63" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                            <path d="M 464.8 73.88 L 461.3 66.88 L 464.8 68.63 L 468.3 66.88 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: var(--ge-adaptive-fg, #000000); stroke: var(--ge-adaptive-fg, #000000);"/>
+                        </g>
+                        <g data-cell-id="oXV-vOv5JahBK_Wcmzxd-16">
+                            <g>
+                                <g>
+                                    <switch>
+                                        <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                            <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 46px; margin-left: 447px;">
+                                                <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                                    <div style="display: inline-block; font-size: 11px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: nowrap; ">
+                                                        <span style="">
+                                                            <mjx-container class="MathJax" jax="SVG" overflow="overflow">
+                                                                <svg xmlns="http://www.w3.org/2000/svg" width="3.696ex" height="2.059ex" role="img" focusable="false" viewBox="0 -705 1633.7 910" xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.464ex;">
+                                                                    <defs>
+                                                                        <path id="MJX-35-TEX-I-1D453" d="M118-162l9 5c19 9 35 28 35 54 0 28-18 42-44 42-37 0-63-31-63-71 0-45 37-73 84-73 25 0 49 11 73 32 40 38 67 98 91 205 8 34 19 90 46 231l23 122 56 0c62 0 60 0 63 6 1 3 7 26 7 32 0 8-4 8-63 8-52 0-55 0-55 2 3 3 22 130 39 197 5 20 18 38 38 38 9 0 21-3 30-6l-9-5c-19-9-35-28-35-54 0-28 18-42 44-42 36 0 63 31 63 69 0 46-40 72-85 75-37 0-59-13-83-33-31-27-48-64-63-132-4-15-21-106-21-108 0-1-19-1-48-1-53 0-52 0-55-6-1-1-3-9-5-16-4-16-3-19 2-22 3-2 6-2 50-2l47 0 0-3c-4-4-79-445-102-508-9-22-22-42-40-42-10 0-20 4-29 6Z"/>
+                                                                        <path id="MJX-35-TEX-N-64" d="M244 442c-113 0-210-95-210-227 0-14 0-27 1-35 9-59 35-108 76-144 30-26 72-47 124-47 54 0 97 20 130 48l8 7 0-55 7 0c6 1 153 11 155 11l0 46-18 0c-44 2-55 8-59 35-1 3-1 142-1 309l0 304-3 0c-2 0-37-3-78-6-41-2-75-5-76-5-2 0-2-2-2-23l0-23 18 0c44-2 55-8 59-34 1-4 1-52 1-108l0-102c-33 28-78 49-132 49m129-100l0-239-4-6c-26-44-72-71-118-71-35 0-58 12-78 33-33 32-42 80-42 152 0 77 7 122 42 158 24 23 54 36 87 36 54 0 88-28 113-63Z"/>
+                                                                        <path id="MJX-35-TEX-N-61" d="M116 305c32 0 54 25 54 54 0 16-10 36-22 44 0 5 55 8 67 8 50 0 84-28 97-71 5-13 6-25 6-50l0-22-14 0c-72-4-126-15-174-37-25-11-40-21-57-38-21-21-39-49-39-86 0-13 3-26 8-38 19-49 80-80 148-80 43 0 82 14 114 41 8 7 18 21 25 28l0-4c9-32 36-60 71-60 45 0 79 29 90 65 2 7 2 9 3 47l0 39-40 0 0-36c0-39-1-45-6-55-4-9-11-14-19-14-8 0-16 5-20 14-6 12-6 9-6 140 0 130 0 128-6 146-20 64-89 108-178 108-74 0-130-21-147-57-5-11-8-22-8-32 0-29 21-54 53-54m202-130c-1-56-1-59-3-66-11-44-51-83-106-83-47 0-83 35-83 80 0 16 4 32 11 45 25 47 85 75 175 81 2 1 5 1 5 1 1 0 1-26 1-58Z"/>
+                                                                        <path id="MJX-35-TEX-N-63" d="M350 305c30 0 54 21 54 52 0 8-1 17-3 23-17 52-79 68-151 68-55 0-97-19-133-48-45-38-74-91-82-153-1-7-1-20-1-33 0-13 0-26 1-32 13-77 55-137 119-170 31-16 59-23 95-23 60 0 109 26 141 72 10 16 25 50 25 59 0 3-4 7-6 9l-14 0c-17 0-18-1-21-12-10-35-32-65-58-78-13-7-28-10-44-10-50 0-88 28-110 61-21 32-31 73-31 129 0 76 12 122 47 157 21 23 39 32 80 32 17 0 36-2 49-4 12-2 11-1 5-8-10-10-15-24-15-38 0-28 21-53 53-53Z"/>
+                                                                    </defs>
+                                                                    <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+                                                                        <g data-mml-node="math" data-latex="f_\text{dac}">
+                                                                            <g data-mml-node="msub" data-latex="f_\text{dac}">
+                                                                                <g data-mml-node="mi" data-latex="f">
+                                                                                    <use data-c="1D453" xlink:href="#MJX-35-TEX-I-1D453"/>
+                                                                                </g>
+                                                                                <g data-mml-node="mtext" transform="translate(523,-150) scale(0.707)" data-latex="\text{dac}">
+                                                                                    <use data-c="64" xlink:href="#MJX-35-TEX-N-64"/>
+                                                                                    <use data-c="61" xlink:href="#MJX-35-TEX-N-61" transform="translate(556,0)"/>
+                                                                                    <use data-c="63" xlink:href="#MJX-35-TEX-N-63" transform="translate(1056,0)"/>
+                                                                                </g>
+                                                                            </g>
+                                                                        </g>
+                                                                    </g>
+                                                                </svg>
+                                                            </mjx-container>
+                                                        </span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </foreignObject>
+                                        <text x="447" y="49" fill="#000000" font-family="Helvetica" font-size="11px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                            \(f_\text{dac}\)
+                                        </text>
+                                    </switch>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                    <g data-cell-id="oXV-vOv5JahBK_Wcmzxd-14">
+                        <g transform="translate(0.5,0.5)">
+                            <path d="M 227 20 L 67 20 L 67 68.63" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                            <path d="M 67 73.88 L 63.5 66.88 L 67 68.63 L 70.5 66.88 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: var(--ge-adaptive-fg, #000000); stroke: var(--ge-adaptive-fg, #000000);"/>
+                        </g>
+                        <g data-cell-id="oXV-vOv5JahBK_Wcmzxd-15">
+                            <g>
+                                <g>
+                                    <switch>
+                                        <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                            <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 49px; margin-left: 88px;">
+                                                <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                                    <div style="display: inline-block; font-size: 11px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: nowrap; ">
+                                                        <mjx-container class="MathJax" jax="SVG" overflow="overflow">
+                                                            <svg xmlns="http://www.w3.org/2000/svg" width="3.696ex" height="2.059ex" role="img" focusable="false" viewBox="0 -705 1633.7 910" xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.464ex;">
+                                                                <defs>
+                                                                    <path id="MJX-36-TEX-I-1D453" d="M118-162l9 5c19 9 35 28 35 54 0 28-18 42-44 42-37 0-63-31-63-71 0-45 37-73 84-73 25 0 49 11 73 32 40 38 67 98 91 205 8 34 19 90 46 231l23 122 56 0c62 0 60 0 63 6 1 3 7 26 7 32 0 8-4 8-63 8-52 0-55 0-55 2 3 3 22 130 39 197 5 20 18 38 38 38 9 0 21-3 30-6l-9-5c-19-9-35-28-35-54 0-28 18-42 44-42 36 0 63 31 63 69 0 46-40 72-85 75-37 0-59-13-83-33-31-27-48-64-63-132-4-15-21-106-21-108 0-1-19-1-48-1-53 0-52 0-55-6-1-1-3-9-5-16-4-16-3-19 2-22 3-2 6-2 50-2l47 0 0-3c-4-4-79-445-102-508-9-22-22-42-40-42-10 0-20 4-29 6Z"/>
+                                                                    <path id="MJX-36-TEX-N-61" d="M116 305c32 0 54 25 54 54 0 16-10 36-22 44 0 5 55 8 67 8 50 0 84-28 97-71 5-13 6-25 6-50l0-22-14 0c-72-4-126-15-174-37-25-11-40-21-57-38-21-21-39-49-39-86 0-13 3-26 8-38 19-49 80-80 148-80 43 0 82 14 114 41 8 7 18 21 25 28l0-4c9-32 36-60 71-60 45 0 79 29 90 65 2 7 2 9 3 47l0 39-40 0 0-36c0-39-1-45-6-55-4-9-11-14-19-14-8 0-16 5-20 14-6 12-6 9-6 140 0 130 0 128-6 146-20 64-89 108-178 108-74 0-130-21-147-57-5-11-8-22-8-32 0-29 21-54 53-54m202-130c-1-56-1-59-3-66-11-44-51-83-106-83-47 0-83 35-83 80 0 16 4 32 11 45 25 47 85 75 175 81 2 1 5 1 5 1 1 0 1-26 1-58Z"/>
+                                                                    <path id="MJX-36-TEX-N-64" d="M244 442c-113 0-210-95-210-227 0-14 0-27 1-35 9-59 35-108 76-144 30-26 72-47 124-47 54 0 97 20 130 48l8 7 0-55 7 0c6 1 153 11 155 11l0 46-18 0c-44 2-55 8-59 35-1 3-1 142-1 309l0 304-3 0c-2 0-37-3-78-6-41-2-75-5-76-5-2 0-2-2-2-23l0-23 18 0c44-2 55-8 59-34 1-4 1-52 1-108l0-102c-33 28-78 49-132 49m129-100l0-239-4-6c-26-44-72-71-118-71-35 0-58 12-78 33-33 32-42 80-42 152 0 77 7 122 42 158 24 23 54 36 87 36 54 0 88-28 113-63Z"/>
+                                                                    <path id="MJX-36-TEX-N-63" d="M350 305c30 0 54 21 54 52 0 8-1 17-3 23-17 52-79 68-151 68-55 0-97-19-133-48-45-38-74-91-82-153-1-7-1-20-1-33 0-13 0-26 1-32 13-77 55-137 119-170 31-16 59-23 95-23 60 0 109 26 141 72 10 16 25 50 25 59 0 3-4 7-6 9l-14 0c-17 0-18-1-21-12-10-35-32-65-58-78-13-7-28-10-44-10-50 0-88 28-110 61-21 32-31 73-31 129 0 76 12 122 47 157 21 23 39 32 80 32 17 0 36-2 49-4 12-2 11-1 5-8-10-10-15-24-15-38 0-28 21-53 53-53Z"/>
+                                                                </defs>
+                                                                <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+                                                                    <g data-mml-node="math" data-latex="f_\text{adc}">
+                                                                        <g data-mml-node="msub" data-latex="f_\text{adc}">
+                                                                            <g data-mml-node="mi" data-latex="f">
+                                                                                <use data-c="1D453" xlink:href="#MJX-36-TEX-I-1D453"/>
+                                                                            </g>
+                                                                            <g data-mml-node="mtext" transform="translate(523,-150) scale(0.707)" data-latex="\text{adc}">
+                                                                                <use data-c="61" xlink:href="#MJX-36-TEX-N-61"/>
+                                                                                <use data-c="64" xlink:href="#MJX-36-TEX-N-64" transform="translate(500,0)"/>
+                                                                                <use data-c="63" xlink:href="#MJX-36-TEX-N-63" transform="translate(1056,0)"/>
+                                                                            </g>
+                                                                        </g>
+                                                                    </g>
+                                                                </g>
+                                                            </svg>
+                                                        </mjx-container>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </foreignObject>
+                                        <text x="88" y="52" fill="#000000" font-family="Helvetica" font-size="11px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                            \(f_\text{adc}\)
+                                        </text>
+                                    </switch>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                    <g data-cell-id="oXV-vOv5JahBK_Wcmzxd-11">
+                        <g style="filter: drop-shadow(light-dark(rgba(0, 0, 0, 0.25), rgba(237, 237, 237, 0.25)) 2px 3px 2px);">
+                            <rect x="227" y="5" width="80" height="30" fill="#ffffff" stroke="#000000" stroke-width="2" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: var(--ge-adaptive-fg, #000000);"/>
+                        </g>
+                        <g>
+                            <g>
+                                <switch>
+                                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 78px; height: 1px; padding-top: 20px; margin-left: 228px;">
+                                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                                <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                    Clocking
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </foreignObject>
+                                    <text x="267" y="24" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                        Clocking
+                                    </text>
+                                </switch>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+    <switch>
+        <g requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility"/>
+        <a transform="translate(0,-5)" xlink:href="https://www.drawio.com/doc/faq/svg-export-text-problems" target="_blank">
+            <text text-anchor="middle" font-size="10px" x="50%" y="100%">
+                Text is not SVG - cannot display
+            </text>
+        </a>
+    </switch>
+</svg>

@@ -21,6 +21,7 @@ Two guest designs use the core, each in its own repository, both installing this
 | [uspas_llrf_core/](https://github.com/BerkeleyLab/uspas_llrf_core/tree/main/uspas_llrf_core) | Python: the register map (`regmap.py`), the DSP, core and shell models, the IP generator (`gen.py`), the core's testbench (`tb/`), the file manifest (`sources.py`) of what the wheel ships |
 | [rtl/](https://github.com/BerkeleyLab/uspas_llrf_core/tree/main/rtl) | RTL: the core (`core/`), DSP primitives (`dsp/`), the IF front end (`frontend/`), localbus (`localbus/`), and the unit tests (`tests/`, one directory per unit, cocotb) |
 | [examples/](https://github.com/BerkeleyLab/uspas_llrf_core/tree/main/examples) | Teaching examples: one IF channel through the loop (`llrf_loop/`), a BPM (`bpm/`) |
+| [doc/](https://github.com/BerkeleyLab/uspas_llrf_core/tree/main/doc) | The DSP and loop documentation ([README](https://github.com/BerkeleyLab/uspas_llrf_core/blob/main/doc/README.md)), the loops' latency ([loop_latency.md](https://github.com/BerkeleyLab/uspas_llrf_core/blob/main/doc/loop_latency.md)), notebooks |
 | `bedrock` | [Bedrock](https://github.com/BerkeleyLab/Bedrock), the DSP and bus library the RTL uses; the wheel ships the files the manifest lists |
 
 ## Development
