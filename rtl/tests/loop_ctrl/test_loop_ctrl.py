@@ -1,5 +1,6 @@
 import random
 
+import numpy as np
 import cocotb
 from cocotb.clock import Clock
 from cocotb.triggers import FallingEdge, ReadOnly, RisingEdge
@@ -326,10 +327,12 @@ async def test_sin_free_running(dut):
 
 @cocotb.test(timeout_time=5, timeout_unit='ms')
 async def test_pulse_reset(dut):
-    """Closed amplitude loop, pulse mode, no field: the integrator ramps the
-    drive during each pulse. It is held in reset while the drive is off, so
-    the second pulse's drive repeats the first's instead of starting from an
-    integrator wound up between the pulses."""
+    """The PI reset between pulses, in isolation: closed amplitude loop, pulse
+    mode, no field (the error is constant, so the integrator ramps the drive
+    during each pulse). It is held in reset while the drive is off, so the
+    second pulse's drive repeats the first's instead of starting from an
+    integrator wound up between the pulses. It does not show the loop closing;
+    test_pulse_closed_loop does, on a plant."""
     tb = TB(dut)
     dut.Ki_amp.value = 1 << 8
     await tb.configure(pulse_start=40, pulse_high_len=120, amp_setpoint=3000, amp_loop_enable=1)
@@ -344,6 +347,87 @@ async def test_pulse_reset(dut):
     tb.check()
     assert max(pulses[0]) > 1000, f'the drive did not ramp: max {max(pulses[0])}'
     assert pulses[0] == pulses[1], 'the second pulse did not start from a cleared integrator'
+
+
+class Plant:
+    """The field of a cavity-like plant for the closed loop: the drive, `delay`
+    clocks late, scaled by `gain`, rotated by `phase_deg` and low-pass filtered
+    (one pole, `alpha` per clock). Complex, in the loop's I/Q counts."""
+
+    def __init__(self, gain, phase_deg, delay=10, alpha=0.9):
+        self.rot = gain * np.exp(1j * np.deg2rad(phase_deg))
+        self.alpha = alpha
+        self.pipe = [0j] * delay
+        self.field = 0j
+
+    def step(self, drive):
+        self.pipe.append(drive)
+        self.field = self.alpha * self.field + (1 - self.alpha) * self.rot * self.pipe.pop(0)
+        return self.field
+
+
+async def closed_loop_pulse(tb, plant, start, high_len, gap):
+    """One pulse of the closed loop on `plant`: its field is fed to loop_ctrl
+    every clock, from the drive loop_ctrl produced. Returns the (drive, field,
+    amp_measured, phs_measured) of each clock of the pulse and of `gap` clocks
+    after it."""
+    dut = tb.dut
+    log = []
+    await tb.cycle(trig=1, pulse_mode=1)
+    for _ in range(start + high_len + gap):
+        await tb.cycle(pulse_mode=1)
+        drive = complex(dut.drive_i.value.to_signed(), dut.drive_q.value.to_signed())
+        field = plant.step(drive)
+        dut.field_i.value = int(np.clip(round(field.real), SAT_MIN, SAT_MAX))
+        dut.field_q.value = int(np.clip(round(field.imag), SAT_MIN, SAT_MAX))
+        log.append((drive, field, dut.amp_measured.value.to_signed(), dut.phs_measured.value.to_signed()))
+    return log
+
+
+@cocotb.test(timeout_time=5, timeout_unit='ms')
+async def test_pulse_closed_loop(dut):
+    """Both loops closed on a plant, pulse mode: during each pulse the field
+    reaches the setpoints (amplitude and phase) through the loop, whatever the
+    plant's gain and phase are (the second pulse's plant differs, so the open
+    loop drive would miss), and every pulse starts from a cleared integrator
+    (the first and third pulse, on the same plant, give the same drive).
+    Between the pulses the field is 0 (no drive) and the loop is held."""
+    tb = TB(dut)
+    amp_sp, phs_sp_deg = 20000, 40
+    phs_sp = int(phs_sp_deg / 360 * (1 << DWBB))
+    start, high_len, gap = 40, 3000, 600
+    dut.Kp_amp.value = dut.Kp_phs.value = 1000
+    dut.Ki_amp.value = dut.Ki_phs.value = 100
+    dut.phs_loop_enable.value = 1
+    await tb.configure(pulse_start=start, pulse_high_len=high_len, amp_setpoint=amp_sp,
+                       phs_setpoint=phs_sp, amp_loop_enable=1)
+    cordic_gain = float(np.prod([np.sqrt(1 + 4.0**-n) for n in range(19)]))
+    runs = []
+    for gain, phase in ((0.5, 30), (0.4, 50), (0.5, 30)):
+        runs.append(await closed_loop_pulse(tb, Plant(gain, phase), start, high_len, gap))
+        dut.field_i.value = dut.field_q.value = 0
+    tb.check()
+    for (gain, phase), log in zip(((0.5, 30), (0.4, 50), (0.5, 30)), runs):
+        tail = log[start + 3 * high_len // 4:start + high_len]  # the settled quarter of the pulse
+        field = np.array([f for _, f, _, _ in tail])
+        amp = np.mean([a for _, _, a, _ in tail])
+        phs = np.mean([p for _, _, _, p in tail])
+        err_deg = (phs - phs_sp) / (1 << DWBB) * 360
+        assert abs(amp - amp_sp) < 0.02 * amp_sp, f'plant {gain}/{phase}: amp_measured {amp:.0f} vs {amp_sp}'
+        assert abs(err_deg) < 0.5, f'plant {gain}/{phase}: phase error {err_deg:.2f} deg'
+        # the same from the field itself, not the loop's readback
+        assert abs(np.mean(np.abs(field)) * cordic_gain - amp_sp) < 0.02 * amp_sp
+        assert abs(np.degrees(np.angle(np.mean(field))) - phs_sp_deg) < 1.0
+        # the drive had to differ with the plant: it is not the open-loop value
+        drive = np.mean([d for d, _, _, _ in tail])
+        assert abs(abs(drive) * gain * cordic_gain - amp_sp) < 0.03 * amp_sp
+        assert abs(np.degrees(np.angle(drive)) + phase - phs_sp_deg) < 1.0
+        gap_log = log[start + high_len + 100:]
+        assert all(d == 0 for d, _, _, _ in gap_log), 'drive between the pulses'
+    drives = [np.array([d for d, _, _, _ in log]) for log in runs]
+    assert np.array_equal(drives[0], drives[2]), 'the third pulse did not start from a cleared integrator'
+    assert not np.allclose(drives[0][start + high_len // 2], drives[1][start + high_len // 2]), \
+        'the plants differ, the drives must too'
 
 
 FF_LATENCY = 24  # pulse_idx = k to drive_i/q: table read, its register, pi_scalar's sum, tx_cordic
