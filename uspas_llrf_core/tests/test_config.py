@@ -29,3 +29,10 @@ def test_bedrock_check(tmp_path, capsys):
     assert main(['config', '--bedrock-check', str(other)]) == 1
     out = capsys.readouterr().out
     assert f in out and sources.BEDROCK_V[1] in out
+
+
+def test_version(capsys):
+    import uspas_llrf_core
+    for flag in ('--version', '-V'):
+        assert main([flag]) == 0
+        assert capsys.readouterr().out == f'uspas-llrf-core {uspas_llrf_core.__version__}\n'
