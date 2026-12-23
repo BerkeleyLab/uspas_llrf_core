@@ -24,7 +24,7 @@ license-files = ["LICEN[CS]E*"]
 
 [project.optional-dependencies]
 test = [
-    "cocotb==2.0.1",
+    "cocotb==2.1.0",
     "cocotb-bus==0.3.0",
     "cocotbext-axi==0.1.28",
     "pytest==9.0.2",
