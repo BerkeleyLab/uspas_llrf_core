@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 # model and the RTL, for a guest that installs it with pip
 [project]
 name = "uspas_llrf_core"
-version = "0.1.0"
+version = "0.1.1"
 authors = [
   {name = "Qiang Du", email = "QDu@lbl.gov"},
   {name = "Lawrence Doolittle", email = "LRDoolittle@lbl.gov"},
